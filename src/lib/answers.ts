@@ -101,6 +101,7 @@ export const answerPosts: InsightPost[] = [
           { href: "/insights/ai-agents-without-documented-processes", label: "Can AI agents work if our processes are not written down?" },
           { href: "/insights/ai-agent-invoice-processing", label: "Can an AI agent process supplier invoices end to end?" },
           { href: "/insights/ai-agent-credit-control-chasing", label: "Can an AI agent chase unpaid invoices without upsetting my customers?" },
+          { href: "/insights/ai-agent-bank-reconciliation", label: "Can an AI agent reconcile our bank transactions every day?" },
         ],
       },
       {
@@ -1119,6 +1120,7 @@ export const answerPosts: InsightPost[] = [
           { href: "/insights/ai-agent-permissions-for-small-business", label: "What should an AI agent be allowed to do without asking?" },
           { href: "/insights/ai-agents-without-documented-processes", label: "Can AI agents work if our processes are not written down?" },
           { href: "/insights/ai-agent-credit-control-chasing", label: "Can an AI agent chase unpaid invoices without upsetting my customers?" },
+          { href: "/insights/ai-agent-bank-reconciliation", label: "Can an AI agent reconcile our bank transactions every day?" },
         ],
       },
       nextStep(
@@ -1201,6 +1203,7 @@ export const answerPosts: InsightPost[] = [
           { href: "/insights/ai-agent-invoice-processing", label: "Can an AI agent process supplier invoices end to end?" },
           { href: "/insights/back-office-tasks-ai-agents-can-take-over", label: "Which back-office tasks can AI agents take over?" },
           { href: "/insights/ai-agent-permissions-for-small-business", label: "What should an AI agent be allowed to do without asking?" },
+          { href: "/insights/ai-agent-bank-reconciliation", label: "Can an AI agent reconcile our bank transactions every day?" },
         ],
       },
       nextStep(
@@ -1222,6 +1225,88 @@ export const answerPosts: InsightPost[] = [
       {
         q: "Do we need new software for an AI credit control agent?",
         a: "No. The agent works inside the accounting tool and inbox you already use, with access limited to what the chasing job needs.",
+      },
+    ],
+  },
+  {
+    slug: "ai-agent-bank-reconciliation",
+    title: "Can an AI agent reconcile our bank transactions every day?",
+    excerpt:
+      "Yes. An AI agent can reconcile your bank transactions every day, matching each new bank line to the right invoice, bill or receipt and handing anything that does not fit to a person. Aygency builds the agent around how your books are kept today, so the accounts stay current every morning and nothing is posted or changed without the approval you set in the command centre.",
+    metaDescription:
+      "Yes. An Aygency agent matches each day's bank lines to invoices, bills and receipts, flags what does not fit and posts nothing without your approval.",
+    date: "30 November 2026",
+    readTime: "4 min read",
+    content: [
+      {
+        heading: "How daily reconciliation works with an agent",
+        paragraphs: [
+          "Collect: each morning the agent picks up the new lines from your bank feed. Match: it pairs each line with the invoice, bill, payment or receipt it belongs to, using the references, amounts, dates and the way your team has coded similar lines before. Check: it looks in the accounts inbox for the missing piece, such as a remittance advice or a receipt, before calling anything unmatched. Queue: confident matches and suggested entries wait in the command centre, grouped so a person can approve them in one pass. Flag: anything that does not fit, such as a part payment or an unknown payee, goes to a named person with the evidence attached.",
+          "The result is a short daily review instead of a month-end catch-up, and figures you can trust whenever you open the accounts.",
+        ],
+      },
+      {
+        heading: "Reconciling by hand vs with an Aygency agent",
+        paragraphs: [
+          "By hand: lines pile up until someone has a free afternoon, receipts are hunted down weeks later, and cash position is a guess between sessions.",
+          "With an Aygency agent: every line is looked at the day it lands, the paperwork is gathered while it is fresh, and your team only deals with the exceptions. Reconciliation keeps pace as transaction volume grows, without another admin hire.",
+        ],
+      },
+      {
+        heading: "It builds on what your accounting tool already does",
+        paragraphs: [
+          "Accounting software is already moving this way. Xero describes its JAX feature as reconciling bank transactions automatically when it is highly confident they match, and otherwise suggesting a match and leaving the transaction for you to reconcile manually. An Aygency agent works alongside tools like this and covers the steps around them: finding the remittance in the inbox, drafting a request to a supplier for a missing receipt, and preparing the explanation your accountant needs.",
+          "Good records also matter beyond the books. GOV.UK says a limited company must keep accounting records of all money received and spent, including documents such as bank statements, and keep them for 6 years from the end of the last company financial year they relate to. A daily agent keeps that trail complete as you go.",
+        ],
+        links: [
+          { href: "https://www.xero.com/uk/accounting-software/reconcile-bank-transactions/", label: "Read Xero: automatic bank reconciliation with JAX" },
+          { href: "https://www.gov.uk/running-a-limited-company/company-and-accounting-records", label: "Read GOV.UK: company and accounting records" },
+        ],
+      },
+      {
+        heading: "What it looks like in practice",
+        paragraphs: [
+          "Forty new lines arrive overnight. By the time your finance lead logs in, most are matched and waiting for approval, two card payments have their receipts attached from the inbox, and one transfer from a customer is flagged because it covers three invoices at once. Approving the queue is quick, and the flagged payment is split correctly by the person who knows the account.",
+          "This is the repetitive back-office work where time comes back fastest. In one deployment, a single agent saved a business over 100 hours of work.",
+        ],
+      },
+      {
+        heading: "Worth knowing",
+        paragraphs: [
+          "The strongest results come when bank rules, account codes and who approves what are agreed at the start. We capture those during discovery and write them into the agent, so it reconciles the way your bookkeeper or accountant already expects.",
+          "Your team stays in control throughout: human approval before high-impact actions such as posting or changing an entry, limited access so the agent only reaches the bank feed, accounts and inbox it needs, full logs of every match, the ability to pause or stop it instantly, and written red lines it cannot cross, for example never moving money or deleting a transaction.",
+        ],
+      },
+      {
+        heading: "Related questions",
+        paragraphs: [
+          "Go deeper on finance work agents can take on.",
+        ],
+        links: [
+          { href: "/insights/ai-agent-invoice-processing", label: "Can an AI agent process supplier invoices end to end?" },
+          { href: "/insights/ai-agent-credit-control-chasing", label: "Can an AI agent chase unpaid invoices without upsetting my customers?" },
+          { href: "/insights/back-office-tasks-ai-agents-can-take-over", label: "Which back-office tasks can AI agents take over?" },
+        ],
+      },
+      nextStep(
+        "Next step",
+        "Daily reconciliation is one of the back-office jobs Aygency's agents take on first, because current books free up time and make every growth decision clearer. See what back-office agents do, or talk to us about how your books are kept today.",
+        "/services/back-office-agents",
+        "See back-office agents",
+      ),
+    ],
+    faqs: [
+      {
+        q: "Will the AI agent post entries to our accounts without approval?",
+        a: "No. Matches and new entries wait in the command centre until a person approves them, in line with the approval rules you set. Changing your books is a high-impact action, so you always see it first.",
+      },
+      {
+        q: "What happens with a payment the agent cannot match?",
+        a: "It looks in the inbox for the missing remittance or receipt first. If it still cannot match the line, it passes it to the person you name with the evidence attached.",
+      },
+      {
+        q: "Do we need new accounting software for a reconciliation agent?",
+        a: "No. The agent works with the accounting tool, bank feed and inbox you already use, with access limited to what the reconciliation job needs.",
       },
     ],
   },
