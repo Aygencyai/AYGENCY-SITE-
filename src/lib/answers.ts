@@ -1144,6 +1144,7 @@ export const answerPosts: InsightPost[] = [
           { href: "/insights/ai-agents-without-documented-processes", label: "Can AI agents work if our processes are not written down?" },
           { href: "/insights/ai-agent-credit-control-chasing", label: "Can an AI agent chase unpaid invoices without upsetting my customers?" },
           { href: "/insights/ai-agent-bank-reconciliation", label: "Can an AI agent reconcile our bank transactions every day?" },
+          { href: "/insights/ai-agent-month-end-close", label: "Can an AI agent do our month-end close?" },
         ],
       },
       nextStep(
@@ -1227,6 +1228,7 @@ export const answerPosts: InsightPost[] = [
           { href: "/insights/back-office-tasks-ai-agents-can-take-over", label: "Which back-office tasks can AI agents take over?" },
           { href: "/insights/ai-agent-permissions-for-small-business", label: "What should an AI agent be allowed to do without asking?" },
           { href: "/insights/ai-agent-bank-reconciliation", label: "Can an AI agent reconcile our bank transactions every day?" },
+          { href: "/insights/ai-agent-month-end-close", label: "Can an AI agent do our month-end close?" },
         ],
       },
       nextStep(
@@ -1309,6 +1311,7 @@ export const answerPosts: InsightPost[] = [
           { href: "/insights/ai-agent-invoice-processing", label: "Can an AI agent process supplier invoices end to end?" },
           { href: "/insights/ai-agent-credit-control-chasing", label: "Can an AI agent chase unpaid invoices without upsetting my customers?" },
           { href: "/insights/back-office-tasks-ai-agents-can-take-over", label: "Which back-office tasks can AI agents take over?" },
+          { href: "/insights/ai-agent-month-end-close", label: "Can an AI agent do our month-end close?" },
         ],
       },
       nextStep(
@@ -1330,6 +1333,89 @@ export const answerPosts: InsightPost[] = [
       {
         q: "Do we need new accounting software for a reconciliation agent?",
         a: "No. The agent works with the accounting tool, bank feed and inbox you already use, with access limited to what the reconciliation job needs.",
+      },
+    ],
+  },
+  {
+    slug: "ai-agent-month-end-close",
+    title: "Can an AI agent do our month-end close?",
+    excerpt:
+      "Yes. An AI agent can do most of the work in your month-end close: checking every account is reconciled, gathering missing bills and receipts, preparing accruals and drafting the month-end pack. Aygency builds it around the checklist your bookkeeper already follows, so the month closes faster and the same way every time, with nothing posted without the approval you set in the command centre.",
+    metaDescription:
+      "Yes. An Aygency agent runs your month-end checklist, prepares reconciliations, accruals and the pack, and posts nothing without your approval.",
+    date: "3 December 2026",
+    updated: "3 December 2026",
+    readTime: "4 min read",
+    content: [
+      {
+        heading: "What the agent does at month end",
+        paragraphs: [
+          "Reconcile: it confirms every bank and card line for the month is matched and lists anything still open. Gather: it checks sales invoices, supplier bills and receipts against the month and drafts requests for anything missing, ready for your team to approve. Prepare: it lists costs that belong to the month but are not billed yet, plus prepayments and the adjustments your bookkeeper normally makes, each with its working shown. Check: it compares the profit and loss and balance sheet with last month and flags any unexpected movement. Report: it drafts the month-end pack and an open-items list for your accountant.",
+          "Your bookkeeper reviews finished workings instead of building them from scratch.",
+        ],
+      },
+      {
+        heading: "Closing by hand vs with an Aygency agent",
+        paragraphs: [
+          "By hand: the close starts when someone finds the time, missing paperwork is chased well into the new month, and checks vary each time.",
+          "With an Aygency agent: the checklist runs the same way every month, chasing starts on day one, and your people focus on the judgement calls. The close keeps pace as the business grows, without adding finance headcount.",
+        ],
+      },
+      {
+        heading: "Why a steady monthly close pays off",
+        paragraphs: [
+          "Section 386 of the Companies Act 2006 requires every company to keep accounting records sufficient to disclose with reasonable accuracy, at any time, its financial position. GOV.UK adds that records such as receipts, invoices and bank statements must be kept for 6 years from the end of the last company financial year they relate to.",
+          "An agent-run monthly close keeps those records complete as you go, so the VAT return, the year end and every growth decision start from figures you can trust.",
+        ],
+        links: [
+          { href: "https://www.legislation.gov.uk/ukpga/2006/46/section/386", label: "Read the Companies Act 2006, section 386" },
+          { href: "https://www.gov.uk/running-a-limited-company/company-and-accounting-records", label: "Read GOV.UK: company and accounting records" },
+        ],
+      },
+      {
+        heading: "What it looks like in practice",
+        paragraphs: [
+          "On the first working day of the month, your finance lead opens the command centre. The bank is matched, two missing supplier bills have already arrived, a draft accrual for an unbilled subscription waits with its working, and one cost line is flagged because it doubled against last month. Approving the queue is quick, and the flag goes to the person who knows the account.",
+          "Repetitive back-office work is where time comes back fastest. In one deployment, a workflow that took about 4 hours a week now runs in about 12 minutes.",
+        ],
+      },
+      {
+        heading: "Worth knowing",
+        paragraphs: [
+          "The strongest results come when your close checklist, account codes and sign-offs are agreed at the start. We capture those during discovery and write them into the agent, so it closes the month the way your bookkeeper expects, and your accountant keeps the final say on tax and the accounts.",
+          "You stay in control throughout: human approval before high-impact actions such as posting a journal, limited access to only the accounts, bank feed and inbox it needs, full logs, the ability to pause or stop it instantly, and written red lines it cannot cross, such as never moving money or changing a closed period.",
+        ],
+      },
+      {
+        heading: "Related questions",
+        paragraphs: [
+          "Go deeper on finance work agents can take on.",
+        ],
+        links: [
+          { href: "/insights/ai-agent-bank-reconciliation", label: "Can an AI agent reconcile our bank transactions every day?" },
+          { href: "/insights/ai-agent-invoice-processing", label: "Can an AI agent process supplier invoices end to end?" },
+          { href: "/insights/ai-agent-credit-control-chasing", label: "Can an AI agent chase unpaid invoices without upsetting my customers?" },
+        ],
+      },
+      nextStep(
+        "Next step",
+        "Month-end close is one of the back-office jobs Aygency's agents take on first, because current books free up time and make scaling decisions clearer. See what back-office agents do, or talk to us about your month end.",
+        "/services/back-office-agents",
+        "See back-office agents",
+      ),
+    ],
+    faqs: [
+      {
+        q: "Will the AI agent post journals or close the month without approval?",
+        a: "No. Accruals, adjustments and other entries wait in the command centre until a person approves them. Signing off the month stays with your team and your accountant.",
+      },
+      {
+        q: "Does a month-end agent replace our bookkeeper or accountant?",
+        a: "No. The agent does the gathering, checking and preparation, so your bookkeeper and accountant spend their time reviewing, advising and making the judgement calls.",
+      },
+      {
+        q: "Do we need new accounting software for a month-end agent?",
+        a: "No. The agent works with the accounting tool, bank feed and inbox you already use, with access limited to what the job needs.",
       },
     ],
   },
