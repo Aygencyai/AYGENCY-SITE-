@@ -8,7 +8,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
     "",
     "/system",
-    "/brain",
     "/services",
     ...services.map((s) => `/services/${s.slug}`),
     "/use-cases",
@@ -19,6 +18,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/about",
     "/trust",
     "/contact",
+    "/privacy",
+    "/terms",
   ];
 
   return paths.map((path) => ({ url: `${SITE_URL}${path}`, lastModified: new Date() }));
