@@ -1145,6 +1145,7 @@ export const answerPosts: InsightPost[] = [
           { href: "/insights/ai-agent-credit-control-chasing", label: "Can an AI agent chase unpaid invoices without upsetting my customers?" },
           { href: "/insights/ai-agent-bank-reconciliation", label: "Can an AI agent reconcile our bank transactions every day?" },
           { href: "/insights/ai-agent-month-end-close", label: "Can an AI agent do our month-end close?" },
+          { href: "/insights/ai-agent-expense-claims", label: "Can an AI agent handle staff expense claims?" },
         ],
       },
       nextStep(
@@ -1312,6 +1313,7 @@ export const answerPosts: InsightPost[] = [
           { href: "/insights/ai-agent-credit-control-chasing", label: "Can an AI agent chase unpaid invoices without upsetting my customers?" },
           { href: "/insights/back-office-tasks-ai-agents-can-take-over", label: "Which back-office tasks can AI agents take over?" },
           { href: "/insights/ai-agent-month-end-close", label: "Can an AI agent do our month-end close?" },
+          { href: "/insights/ai-agent-expense-claims", label: "Can an AI agent handle staff expense claims?" },
         ],
       },
       nextStep(
@@ -1395,6 +1397,7 @@ export const answerPosts: InsightPost[] = [
           { href: "/insights/ai-agent-bank-reconciliation", label: "Can an AI agent reconcile our bank transactions every day?" },
           { href: "/insights/ai-agent-invoice-processing", label: "Can an AI agent process supplier invoices end to end?" },
           { href: "/insights/ai-agent-credit-control-chasing", label: "Can an AI agent chase unpaid invoices without upsetting my customers?" },
+          { href: "/insights/ai-agent-expense-claims", label: "Can an AI agent handle staff expense claims?" },
         ],
       },
       nextStep(
@@ -1416,6 +1419,88 @@ export const answerPosts: InsightPost[] = [
       {
         q: "Do we need new accounting software for a month-end agent?",
         a: "No. The agent works with the accounting tool, bank feed and inbox you already use, with access limited to what the job needs.",
+      },
+    ],
+  },
+  {
+    slug: "ai-agent-expense-claims",
+    title: "Can an AI agent handle staff expense claims?",
+    excerpt:
+      "Yes. An AI agent can handle staff expense claims from receipt to sign-off: reading each receipt, checking the claim against your expenses policy, spotting duplicates and preparing a tidy batch for a manager to approve. Aygency builds the agent around the policy and approvals you already use, so every claim is checked the same way and nothing is paid without the approval you set in the command centre.",
+    metaDescription:
+      "Yes. An Aygency agent reads receipts, checks each claim against your policy, flags exceptions for a manager and pays nothing without your approval.",
+    date: "7 December 2026",
+    updated: "7 December 2026",
+    readTime: "4 min read",
+    content: [
+      {
+        heading: "How an agent handles an expense claim",
+        paragraphs: [
+          "Collect: the agent picks up claims and receipts from wherever your team already sends them, such as an expenses app, a shared inbox or a card feed. Read: it captures the date, supplier, amount and VAT from each receipt. Check: it compares the claim with the receipt and your expenses policy, and spots duplicates, including a receipt claimed twice or already paid on a company card. Code: it suggests the category and VAT treatment the way your bookkeeper normally codes them. Route: claims within policy go to the approving manager as one batch, and anything outside it is flagged with the reason and the receipt attached. Record: once approved, it prepares the entries for your accounting tool.",
+          "Managers approve a clear queue instead of checking every receipt by hand.",
+        ],
+      },
+      {
+        heading: "Checking claims by hand vs with an Aygency agent",
+        paragraphs: [
+          "By hand: claims arrive in a monthly rush, receipts are chased one by one, and how closely each claim is checked depends on who has time.",
+          "With an Aygency agent: every claim is checked against the same rules the day it arrives, missing receipts are requested straight away, and managers only spend time on the exceptions. Expenses keep pace as the team grows, without another admin hire.",
+        ],
+      },
+      {
+        heading: "It follows what HMRC expects from an expenses process",
+        paragraphs: [
+          "HMRC's guidance on VAT compliance controls for employee expenses lists the checks a good process runs. It says duplicate entries should be detected and queried, that manager authorisation should be required before posting to ledgers, and that a valid VAT invoice or VAT receipt must be held to claim input tax. It also notes that 100% computer-aided checks will gain more assurance than sampling.",
+          "An agent makes those checks routine on every claim rather than a sample, and keeps the receipt with each entry so your accountant has the full trail at the VAT return and the year end.",
+        ],
+        links: [
+          { href: "https://www.gov.uk/government/publications/help-with-vat-compliance-controls-guidelines-for-compliance-gfc8/employee-expenses-part-5", label: "Read HMRC on GOV.UK: employee expenses controls" },
+        ],
+      },
+      {
+        heading: "What it looks like in practice",
+        paragraphs: [
+          "At the end of the month, twelve people submit claims. By the next morning the approving manager has a batch of checked claims ready to sign off, two people have already been asked for a missing receipt, and one hotel claim is flagged because it sits above the policy limit. The manager approves the batch, decides on the hotel, and the entries are ready for the books.",
+          "Repetitive back-office work is where time comes back fastest. In one deployment, a single agent saved a business over 100 hours of work.",
+        ],
+      },
+      {
+        heading: "Worth knowing",
+        paragraphs: [
+          "The strongest results come when your expenses policy, limits and approvers are agreed at the start. We capture those during discovery and write them into the agent, so it applies your rules exactly, and your accountant keeps the final say on tax treatment.",
+          "You stay in control throughout: human approval before high-impact actions such as approving or paying a claim, limited access to only the expenses, accounts and inbox it needs, full logs of every check, the ability to pause or stop it instantly, and written red lines it cannot cross, such as never moving money.",
+        ],
+      },
+      {
+        heading: "Related questions",
+        paragraphs: [
+          "Go deeper on finance work agents can take on.",
+        ],
+        links: [
+          { href: "/insights/ai-agent-invoice-processing", label: "Can an AI agent process supplier invoices end to end?" },
+          { href: "/insights/ai-agent-bank-reconciliation", label: "Can an AI agent reconcile our bank transactions every day?" },
+          { href: "/insights/ai-agent-month-end-close", label: "Can an AI agent do our month-end close?" },
+        ],
+      },
+      nextStep(
+        "Next step",
+        "Expense claims are one of the back-office jobs Aygency's agents take on first, because they repeat every month and grow with every hire. See what back-office agents do, or talk to us about how expenses run today.",
+        "/services/back-office-agents",
+        "See back-office agents",
+      ),
+    ],
+    faqs: [
+      {
+        q: "Will the AI agent approve or pay expense claims on its own?",
+        a: "No. The agent checks and prepares each claim, and approval and payment wait for the manager you name in the command centre. Paying money out is a high-impact action, so it always needs your sign-off.",
+      },
+      {
+        q: "What happens when a claim breaks our expenses policy?",
+        a: "The agent flags it to the right manager with the reason and the receipt attached, so the decision is quick and stays with a person.",
+      },
+      {
+        q: "Do we need new expenses software for an AI agent?",
+        a: "No. The agent works with the expenses app, accounting tool and inbox you already use, with access limited to what the job needs.",
       },
     ],
   },
