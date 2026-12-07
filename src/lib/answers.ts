@@ -1461,7 +1461,7 @@ export const answerPosts: InsightPost[] = [
         heading: "What it looks like in practice",
         paragraphs: [
           "At the end of the month, twelve people submit claims. By the next morning the approving manager has a batch of checked claims ready to sign off, two people have already been asked for a missing receipt, and one hotel claim is flagged because it sits above the policy limit. The manager approves the batch, decides on the hotel, and the entries are ready for the books.",
-          "Repetitive back-office work is where time comes back fastest. In one deployment, a single agent saved a business over 100 hours of work.",
+          "Repetitive back-office work is where time comes back fastest: a single deployed agent saved a business over 100 hours of work.",
         ],
       },
       {
