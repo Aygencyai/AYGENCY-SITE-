@@ -103,6 +103,7 @@ export const answerPosts: InsightPost[] = [
           { href: "/insights/ai-agent-credit-control-chasing", label: "Can an AI agent chase unpaid invoices without upsetting my customers?" },
           { href: "/insights/ai-agent-bank-reconciliation", label: "Can an AI agent reconcile our bank transactions every day?" },
           { href: "/insights/how-ai-agents-help-businesses-scale", label: "How do AI agents help businesses scale?" },
+          { href: "/insights/admin-assistant-vs-ai-agents", label: "Should I hire an admin assistant or use AI agents?" },
         ],
       },
       {
@@ -348,38 +349,56 @@ export const answerPosts: InsightPost[] = [
     slug: "admin-assistant-vs-ai-agents",
     title: "Should I hire an admin assistant or use AI agents?",
     excerpt:
-      "For repetitive admin, AI agents are the stronger choice: they work around the clock, never fall behind on a busy week, and scale as the business grows without another hire. Keep people for the work that needs a human touch. Aygency builds agents that take the admin off your team so the people you do hire spend their time where it matters.",
+      "Use AI agents for the repetitive admin and hire people for the work that needs a person. Agents take on inbox triage, document chasing, data entry, invoicing and reporting at any volume, slot into the tools you already use, and ask before anything high-impact. Your next hire can then be someone who wins or serves clients, not another pair of hands for admin.",
     metaDescription:
-      "For repetitive admin, AI agents work around the clock and scale as you grow, without another hire. Keep your people for the work that needs a human touch.",
+      "Use AI agents for repetitive admin and hire people for work that needs a person. A side-by-side comparison, with the safeguards that keep you in control.",
     date,
+    updated: "8 December 2026",
     readTime: "4 min read",
     content: [
       {
-        heading: "What an admin hire really involves",
+        heading: "What does hiring an admin assistant involve?",
         paragraphs: [
-          "Hiring takes time: recruiting, onboarding, training and management. A good assistant then has a fixed number of hours in the day, holidays, sick days, and eventually moves on, taking their knowledge with them. When the workload grows again, so does the hiring.",
-        ],
-      },
-      {
-        heading: "What AI agents offer instead",
-        paragraphs: [
-          "Agents handle data entry, inbox triage, scheduling, invoicing, document chasing and reporting at any hour and any volume. They follow your process the same way every time. What they learn about your business stays in your Brain, so knowledge builds up instead of walking out of the door.",
-          "Aygency designs each agent around how your business already runs, and keeps improving it. You stay in control through the command centre, approving anything high-impact.",
-        ],
-      },
-      {
-        heading: "What it looks like in practice",
-        paragraphs: [
-          "Instead of hiring someone to manage the inbox and calendar, agents sort and answer routine messages, book and confirm appointments, and prepare the weekly report. Anything sensitive or unusual is flagged for you. Your existing team stops drowning in admin, and the next hire can be someone who wins or serves clients.",
+          "More than the salary. GOV.UK's step-by-step guide for employing someone for the first time covers checking National Minimum Wage, National Insurance, sick pay and pension contributions, registering with HMRC and setting up PAYE, workplace pension duties and Employers' Liability insurance, before you recruit at all. Then comes onboarding and training, and a role with fixed hours, holidays and a notice period.",
+          "Staffing costs are also front of mind for many firms: in November 2026, 36% of UK businesses with 10 or more employees told the ONS they expect staffing costs to rise over the next three months.",
         ],
         links: [
+          { href: "https://www.gov.uk/employing-staff", label: "GOV.UK: Get ready to employ someone for the first time" },
+          { href: "https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/bulletins/businessinsightsandimpactontheukeconomy/3december2026", label: "ONS: Business insights, 3 December 2026" },
+        ],
+      },
+      {
+        heading: "Admin assistant vs AI agents, side by side",
+        paragraphs: [
+          "Getting started: an assistant is recruited, onboarded and trained. An agent is designed around a workflow you already run and slots into your existing tools.",
+          "Capacity: an assistant has a set number of hours. Agents keep pace with the volume, so a busy week does not become a backlog.",
+          "Consistency: people vary from day to day. Agents follow your process the same way every time and escalate anything unusual.",
+          "Know-how: when an assistant moves on, their knowledge often goes too. With Aygency, what the system learns stays in your Business Brain.",
+          "Best at: people win on relationships, judgement and presence. Agents win on structured, repeatable work at any hour.",
+        ],
+      },
+      {
+        heading: "What can AI agents take off your desk?",
+        paragraphs: [
+          "The work an admin hire is usually brought in for: sorting the shared inbox and answering routine messages, chasing missing documents, entering data, processing invoices, booking and confirming appointments, and preparing the weekly report. Anything sensitive or unusual is flagged for a person.",
+          "The time adds up. A single deployed agent saved a business over 100 hours of work, and in another deployment a workflow that took about 4 hours a week now runs in about 12 minutes.",
+        ],
+        links: [
+          { href: "/insights/back-office-tasks-ai-agents-can-take-over", label: "Which back-office tasks can AI agents take over?" },
+          { href: "/insights/which-department-to-automate-first", label: "Which part of my business should I hand to AI agents first?" },
           { href: "/insights/how-ai-agents-help-businesses-scale", label: "How do AI agents help businesses scale?" },
         ],
       },
       {
-        heading: "When a person is the right answer",
+        heading: "When is a person the right answer?",
         paragraphs: [
-          "Roles built on relationships, judgement and presence, like greeting clients or handling a difficult conversation, are best done by people. Agents support them, and where a decision needs a human we build that approval into the workflow.",
+          "When the role is built on relationships and judgement, like greeting clients or handling a difficult conversation. Agents support those people by clearing the admin around them, and where a decision needs a human, the approval is built into the workflow.",
+        ],
+      },
+      {
+        heading: "How do you stay in control?",
+        paragraphs: [
+          "Every agent reports into one command centre. Aygency builds in human approval before high-impact actions, limited access for each agent, full logs of what every agent did, the ability to pause or stop any agent instantly, and written red lines agents cannot cross. It is privacy-first and GDPR-aligned, with a DPA available, and Aygency runs and improves the system for you.",
         ],
       },
       nextStep(
@@ -391,16 +410,16 @@ export const answerPosts: InsightPost[] = [
     ],
     faqs: [
       {
+        q: "Should a small business hire an admin assistant or use AI agents?",
+        a: "Use AI agents for repetitive admin such as inbox triage, document chasing, data entry and invoicing, and hire people for work built on relationships and judgement. Many businesses do both, with agents clearing the admin so people focus on clients.",
+      },
+      {
         q: "Can AI agents work alongside an existing assistant?",
-        a: "Yes. Agents take the repetitive work so your assistant can focus on the parts of the role that need a person.",
+        a: "Yes. Agents slot into the tools and steps your team already uses, take the repetitive work, and hand anything that needs a person to your assistant with the context attached.",
       },
       {
-        q: "What happens when an agent is unsure?",
-        a: "It escalates to the right person with the context attached, rather than guessing. High-impact actions always wait for approval.",
-      },
-      {
-        q: "Do agents need managing like an employee?",
-        a: "No. Aygency runs, monitors and improves the system for you. Your role is to approve high-impact actions and tell us what to improve.",
+        q: "Do AI agents need managing like an employee?",
+        a: "No. Aygency runs, monitors and improves the system. Your part is approving high-impact actions in the command centre and telling us what to improve.",
       },
     ],
   },
@@ -732,6 +751,7 @@ export const answerPosts: InsightPost[] = [
           { href: "/insights/ai-agents-without-documented-processes", label: "Can AI agents work if our processes are not written down?" },
           { href: "/insights/how-long-to-deploy-ai-agents", label: "How long does it take to deploy AI agents?" },
           { href: "/insights/how-ai-agents-help-businesses-scale", label: "How do AI agents help businesses scale?" },
+          { href: "/insights/admin-assistant-vs-ai-agents", label: "Should I hire an admin assistant or use AI agents?" },
         ],
       },
       {
