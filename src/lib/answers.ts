@@ -1112,7 +1112,8 @@ export const answerPosts: InsightPost[] = [
     metaDescription:
       "Yes. An Aygency agent reads, checks and matches supplier invoices and prepares the bill in your accounts, while payment waits for your approval.",
     date: "23 November 2026",
-    readTime: "4 min read",
+    updated: "9 December 2026",
+    readTime: "5 min read",
     content: [
       {
         heading: "What end to end looks like",
@@ -1126,6 +1127,13 @@ export const answerPosts: InsightPost[] = [
         paragraphs: [
           "By hand: someone opens each email, keys the details into the accounts, hunts for the matching order, chases mismatches when they find time, and the pile grows with every new customer.",
           "With an Aygency agent: invoices are read, checked and matched as they arrive, mismatches are queried straight away, and your team opens one screen to approve what is ready. The work scales with the business without another admin hire.",
+        ],
+      },
+      {
+        heading: "Which invoices go straight through, and which wait for a person?",
+        paragraphs: [
+          "Invoices from suppliers you already use that agree with the order and the delivery go straight through to a bill ready for approval. Anything that carries more risk is held, with a short note explaining why, so a person decides. That includes an invoice from a new supplier, any change to a supplier's bank details, a possible duplicate (the same amount and supplier under a different invoice number, for example), a price or quantity that does not agree with the order, missing VAT details, and an invoice with no matching order.",
+          "For invoices with no purchase order, such as utilities or subscriptions, the agent suggests how to code the bill based on how your team has coded that supplier before, and a person confirms it. You decide where the lines sit, and you can tighten or loosen them as you see how the agent performs.",
         ],
       },
       {
@@ -1183,6 +1191,10 @@ export const answerPosts: InsightPost[] = [
       {
         q: "What happens when an invoice does not match the order?",
         a: "The agent flags the line that does not agree, drafts a query to the supplier and holds the bill. Both wait in the command centre for a person to check and approve.",
+      },
+      {
+        q: "What if a supplier's bank details change?",
+        a: "The agent never changes them. It holds the invoice, flags the change in the command centre and waits for a person to check it with the supplier before anything moves.",
       },
       {
         q: "Do we need new accounting software for an invoice agent?",
