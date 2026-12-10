@@ -1418,6 +1418,7 @@ export const answerPosts: InsightPost[] = [
           { href: "/insights/ai-agent-invoice-processing", label: "Can an AI agent process supplier invoices end to end?" },
           { href: "/insights/ai-agent-credit-control-chasing", label: "Can an AI agent chase unpaid invoices without upsetting my customers?" },
           { href: "/insights/ai-agent-expense-claims", label: "Can an AI agent handle staff expense claims?" },
+          { href: "/insights/ai-agent-vat-return-preparation", label: "Can an AI agent prepare our VAT return figures?" },
         ],
       },
       nextStep(
@@ -1500,6 +1501,7 @@ export const answerPosts: InsightPost[] = [
           { href: "/insights/ai-agent-invoice-processing", label: "Can an AI agent process supplier invoices end to end?" },
           { href: "/insights/ai-agent-bank-reconciliation", label: "Can an AI agent reconcile our bank transactions every day?" },
           { href: "/insights/ai-agent-month-end-close", label: "Can an AI agent do our month-end close?" },
+          { href: "/insights/ai-agent-vat-return-preparation", label: "Can an AI agent prepare our VAT return figures?" },
         ],
       },
       nextStep(
@@ -1521,6 +1523,87 @@ export const answerPosts: InsightPost[] = [
       {
         q: "Do we need new expenses software for an AI agent?",
         a: "No. The agent works with the expenses app, accounting tool and inbox you already use, with access limited to what the job needs.",
+      },
+    ],
+  },
+  {
+    slug: "ai-agent-vat-return-preparation",
+    title: "Can an AI agent prepare our VAT return figures?",
+    excerpt:
+      "Yes. An AI agent can prepare your VAT return figures every quarter: keeping your sales and purchase records complete, flagging missing receipts and unusual VAT codes, checking the figures against earlier quarters and handing your bookkeeper or accountant a return ready to review. Aygency builds the agent around the Making Tax Digital software and the accountant you already use, and nothing is submitted to HMRC without a person's approval.",
+    metaDescription:
+      "Yes. An Aygency agent keeps VAT records complete, flags missing receipts and odd codes, and prepares the figures for review. Nothing goes to HMRC unapproved.",
+    date: "10 December 2026",
+    updated: "10 December 2026",
+    readTime: "4 min read",
+    content: [
+      {
+        heading: "How an agent prepares your VAT return figures",
+        paragraphs: [
+          "Collect: the agent makes sure every sale, bill, receipt and bank line reaches your accounting software. Check: it looks for missing receipts, purchases with no VAT invoice, invoices still in draft and VAT codes that do not fit the supplier or the sale. Chase: it asks the right person for anything missing while the quarter is still open. Compare: it sets each figure against earlier quarters and explains any big swing. Prepare: it hands your bookkeeper or accountant a clean return with a short note of what changed and what still needs a decision.",
+        ],
+      },
+      {
+        heading: "Preparing VAT by hand vs with an Aygency agent",
+        paragraphs: [
+          "By hand: receipts and coding questions pile up until the deadline, then someone clears them in a rush.",
+          "With an Aygency agent: records are checked every day, gaps are chased as they appear, and every quarter gets the same checks. The return is ready early, and VAT keeps pace as transactions grow, without another admin hire.",
+        ],
+      },
+      {
+        heading: "It works with Making Tax Digital, not around it",
+        paragraphs: [
+          "HMRC's notice on Making Tax Digital for VAT says all VAT-registered businesses must keep records digitally and file their VAT returns using software. If the digital records are up to date, the software can prepare the return, then asks you to declare the information is correct and confirm you want it submitted. HMRC also says copy and paste between programs does not count as a digital link.",
+          "So the agent works inside your existing software to keep the records complete, rather than retyping figures into a separate sheet. Your Making Tax Digital software still works out the return, and the declaration stays with a person.",
+        ],
+        links: [
+          { href: "https://www.gov.uk/government/publications/vat-notice-70022-making-tax-digital-for-vat/vat-notice-70022-making-tax-digital-for-vat", label: "Read HMRC VAT Notice 700/22: Making Tax Digital for VAT" },
+        ],
+      },
+      {
+        heading: "What it looks like in practice",
+        paragraphs: [
+          "The quarter closes on a Friday. By Monday the agent has confirmed every bank line is explained, asked two colleagues for missing receipts and flagged one bill coded at the wrong VAT rate. Your accountant settles the coding and approves the return days before the deadline.",
+          "Repetitive back-office work is where time comes back fastest. In one deployment, a workflow that took about 4 hours a week now runs in about 12 minutes.",
+        ],
+      },
+      {
+        heading: "Worth knowing",
+        paragraphs: [
+          "We agree your VAT scheme, usual coding and who reviews the return during discovery, and write them into the agent. Your accountant keeps the final say on VAT treatment, special schemes and adjustments.",
+          "You stay in control throughout: human approval before high-impact actions such as submitting a return or paying HMRC, limited access to only the records and inbox the job needs, full logs of every check, the ability to pause or stop the agent instantly, and written red lines it cannot cross, such as never filing with HMRC on its own.",
+        ],
+      },
+      {
+        heading: "Related questions",
+        paragraphs: [
+          "Go deeper on finance work agents can take on.",
+        ],
+        links: [
+          { href: "/insights/ai-agent-month-end-close", label: "Can an AI agent do our month-end close?" },
+          { href: "/insights/ai-agent-invoice-processing", label: "Can an AI agent process supplier invoices end to end?" },
+          { href: "/insights/ai-agent-expense-claims", label: "Can an AI agent handle staff expense claims?" },
+        ],
+      },
+      nextStep(
+        "Next step",
+        "VAT preparation is one of the back-office jobs Aygency's agents take on first: it repeats every quarter and grows with every sale. See what back-office agents do, or talk to us about how your VAT return comes together.",
+        "/services/back-office-agents",
+        "See back-office agents",
+      ),
+    ],
+    faqs: [
+      {
+        q: "Will the AI agent submit our VAT return to HMRC?",
+        a: "No. The agent prepares and checks the figures, and the declaration and submission stay with you or your accountant. Filing a return is a high-impact action, so it always waits for a person's approval.",
+      },
+      {
+        q: "Do we need new software for an AI agent to prepare VAT?",
+        a: "No. The agent works with the Making Tax Digital software, bank feed and inbox you already use, with access limited to what the job needs.",
+      },
+      {
+        q: "Does our accountant still review the return?",
+        a: "Yes. They get a checked return with a note of anything unusual, so their time goes on the decisions that need their expertise.",
       },
     ],
   },
