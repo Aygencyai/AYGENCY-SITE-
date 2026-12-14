@@ -102,6 +102,7 @@ export const answerPosts: InsightPost[] = [
           { href: "/insights/ai-agent-invoice-processing", label: "Can an AI agent process supplier invoices end to end?" },
           { href: "/insights/ai-agent-credit-control-chasing", label: "Can an AI agent chase unpaid invoices without upsetting my customers?" },
           { href: "/insights/ai-agent-bank-reconciliation", label: "Can an AI agent reconcile our bank transactions every day?" },
+          { href: "/insights/ai-agent-crm-updates", label: "Can an AI agent keep our CRM up to date after every call and email?" },
           { href: "/insights/how-ai-agents-help-businesses-scale", label: "How do AI agents help businesses scale?" },
           { href: "/insights/admin-assistant-vs-ai-agents", label: "Should I hire an admin assistant or use AI agents?" },
         ],
@@ -168,6 +169,9 @@ export const answerPosts: InsightPost[] = [
         heading: "What it looks like in practice",
         paragraphs: [
           "A team member used to spend each morning sorting enquiries and copying details into the CRM. Now the enquiries arrive already sorted, logged and answered where the answer is routine. Anything that needs a person is waiting for them with the context attached. They do the part of the job that needs them, and skip the rest.",
+        ],
+        links: [
+          { href: "/insights/ai-agent-crm-updates", label: "Can an AI agent keep our CRM up to date after every call and email?" },
         ],
       },
       {
@@ -838,6 +842,7 @@ export const answerPosts: InsightPost[] = [
         links: [
           { href: "/insights/ai-agent-invoice-processing", label: "Can an AI agent process supplier invoices end to end?" },
           { href: "/insights/ai-agent-credit-control-chasing", label: "Can an AI agent chase unpaid invoices without upsetting my customers?" },
+          { href: "/insights/ai-agent-crm-updates", label: "Can an AI agent keep our CRM up to date after every call and email?" },
         ],
       },
       {
@@ -1604,6 +1609,97 @@ export const answerPosts: InsightPost[] = [
       {
         q: "Does our accountant still review the return?",
         a: "Yes. They get a checked return with a note of anything unusual, so their time goes on the decisions that need their expertise.",
+      },
+    ],
+  },
+  {
+    slug: "ai-agent-crm-updates",
+    title: "Can an AI agent keep our CRM up to date after every call and email?",
+    excerpt:
+      "Yes. An AI agent can keep your CRM up to date after every call and email: logging each conversation against the right contact, updating deal stages and next steps, flagging records that disagree and drafting follow-ups for your approval. Aygency builds the agent around the CRM, inbox and phone tools your team already uses, so the pipeline stays current without anyone typing up notes at the end of the day.",
+    metaDescription:
+      "Yes. An Aygency agent logs every call and email to the right CRM record, updates deals and next steps, and drafts follow-ups for your approval.",
+    date: "14 December 2026",
+    updated: "14 December 2026",
+    readTime: "4 min read",
+    content: [
+      {
+        heading: "What the agent does after every call and email",
+        paragraphs: [
+          "Log: the agent records each email, call and meeting against the right contact, company and deal. Update: it moves deal stages, next steps and key dates in line with what was actually said. Tidy: it spots duplicates, missing details and records that disagree with each other. Follow up: it creates tasks for the right person and drafts the follow-up email, ready for approval. Report: the pipeline stays accurate, so sales meetings start from facts.",
+        ],
+      },
+      {
+        heading: "Updating the CRM by hand vs with an Aygency agent",
+        paragraphs: [
+          "By hand: notes get typed up late, if at all, and the CRM shows only part of the picture.",
+          "With an Aygency agent: every conversation is logged within minutes, each update points back to its source, and records stay complete as deals grow, without another admin hire.",
+        ],
+      },
+      {
+        heading: "It works inside the CRM you already use",
+        paragraphs: [
+          "HubSpot's help guide explains that some activities are logged on records automatically, while activities outside HubSpot, such as a meeting not booked through it or a LinkedIn message, can be logged on the record to show the full relationship. That logging is the job that usually slips, and exactly where the agent helps.",
+          "The agent uses the fields and stages your team already has. Nobody learns a new system.",
+        ],
+        links: [
+          { href: "https://knowledge.hubspot.com/records/manually-log-activities-on-records", label: "HubSpot: Create or log activities on a record" },
+        ],
+      },
+      {
+        heading: "Accurate records support good data protection",
+        paragraphs: [
+          "A CRM holds personal data, so accuracy matters beyond sales. The ICO's guidance on the UK GDPR accuracy principle says personal data must be accurate and, where necessary, kept up to date, and its checklist asks organisations to record the source of the data they collect.",
+          "Every update the agent makes is linked to its source, and a changed phone number or job title is corrected as soon as it appears.",
+        ],
+        links: [
+          { href: "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/accuracy/", label: "ICO: Principle (d), accuracy" },
+        ],
+      },
+      {
+        heading: "What it looks like in practice",
+        paragraphs: [
+          "A prospect emails to say they want a proposal and a March start. Within minutes the agent logs the email, moves the deal to proposal, sets the date, creates a task and drafts a reply. The account owner approves it in the command centre with one click.",
+          "Repetitive admin like this is where time comes back fastest: a single deployed agent saved a business over 100 hours of work.",
+        ],
+      },
+      {
+        heading: "Worth knowing",
+        paragraphs: [
+          "In discovery we agree which fields the agent updates on its own and which wait for a person, such as deal value. For calls, it works from the notes or transcript your tools already produce.",
+          "You stay in control throughout: human approval before high-impact actions such as sending an email to a customer, limited access to only the records and inbox the job needs, full logs of every update, the ability to pause or stop the agent instantly, and written red lines it cannot cross, such as never deleting a contact.",
+        ],
+      },
+      {
+        heading: "Related questions",
+        paragraphs: [
+          "Go deeper on back-office work and how much an agent should do on its own.",
+        ],
+        links: [
+          { href: "/insights/back-office-tasks-ai-agents-can-take-over", label: "Which back-office tasks can AI agents take over?" },
+          { href: "/insights/ai-agent-permissions-for-small-business", label: "What should an AI agent be allowed to do without asking?" },
+          { href: "/insights/do-ai-agents-change-how-your-team-works", label: "Do AI agents mean changing how my team works?" },
+        ],
+      },
+      nextStep(
+        "Next step",
+        "CRM upkeep is one of the back-office jobs Aygency's agents take on first: it follows every conversation and grows with every customer. See what back-office agents do, or talk to us about your CRM.",
+        "/services/back-office-agents",
+        "See back-office agents",
+      ),
+    ],
+    faqs: [
+      {
+        q: "Will the AI agent email our customers without asking?",
+        a: "No. The agent drafts follow-ups and they wait for a person's approval. Contacting a customer is a high-impact action, so it always goes through the command centre first.",
+      },
+      {
+        q: "Do we need a new CRM for an AI agent to keep it updated?",
+        a: "No. The agent works with the CRM, inbox and calendar you already use, with access limited to the records the job needs.",
+      },
+      {
+        q: "Can the agent fix duplicates and out-of-date records?",
+        a: "Yes. It flags duplicates, gaps and details that have changed, corrects routine ones under the rules you set, and leaves anything uncertain, such as merging two records, for a person to confirm.",
       },
     ],
   },
