@@ -431,36 +431,60 @@ export const answerPosts: InsightPost[] = [
     slug: "how-to-stay-in-control-of-ai-agents",
     title: "How do I stay in control of what AI agents do?",
     excerpt:
-      "You stay in control through a command centre: one place where you see what every agent has done and approve anything high-impact before it happens. Aygency decides with you which actions need sign-off, and every system can be paused or rolled back. The agents do the work; you keep the final say.",
+      "You stay in control of what AI agents do by deciding up front what each agent may do on its own, approving every high-impact action before it happens, and seeing every action in one command centre. With Aygency, each agent gets only the access its job needs, every action is logged, written red lines set what agents can never do, and any agent can be paused or stopped instantly.",
     metaDescription:
-      "Stay in control of AI agents through a command centre: see what every agent has done, approve anything high-impact first, and pause or roll back any time.",
+      "Stay in control of AI agents: approve high-impact actions first, limit each agent's access, log every action, set red lines and pause any agent instantly.",
     date,
+    updated: "15 December 2026",
     readTime: "4 min read",
     content: [
       {
-        heading: "How the command centre works",
+        heading: "The five controls that keep you in charge",
         paragraphs: [
-          "Every Aygency system runs from one command centre: a single home for your people and your agents. It is the easiest way to centralise your data and have in-house autonomous agents complete complex workflows, while your team keeps oversight and brings its expertise. You can see what each agent did, why, and what it is waiting on. Routine work runs on its own. Anything you mark as high-impact, such as a payment, a refund, or a message to an important client, is prepared by the agent and waits for your approval.",
-          "The CEO Agent sits above the specialists and gives you a plain read on the whole operation: what is working, what needs attention, and what to do next.",
+          "Human approval before high-impact actions: payments, refunds, messages to important clients and anything that commits the business are prepared by the agent and wait for a person to approve, edit or decline.",
+          "Limited access per agent: each agent is set up like a new employee with a clear role, and gets only the tools and data that role needs.",
+          "Full logs: every action is recorded, so you can see what each agent did, why, and what it is waiting on.",
+          "Written red lines: before anything goes live, we agree with you in writing what agents can do alone, what needs approval, and what they must never do.",
+          "Pause or stop instantly: any agent can be paused or stopped the moment you choose.",
+          "Every system is also privacy-first, with GDPR-aligned data handling and a DPA available.",
+        ],
+        links: [
+          { href: "/insights/ai-agent-permissions-for-small-business", label: "What should an AI agent be allowed to do without asking?" },
+          { href: "/insights/are-ai-agents-safe-with-business-data", label: "Is it safe to give AI agents access to my business data?" },
         ],
       },
       {
-        heading: "You set the rules",
+        heading: "How the command centre works",
         paragraphs: [
-          "Before anything goes live, we agree with you what agents can do alone, what needs approval, and who approves it. Those rules live in the system, not in someone's memory. As trust builds, you can hand more over, or keep the approvals exactly where they are.",
-          "Every system has a kill-switch and can be rolled back to a known-good state, so you can stop or undo at any time.",
+          "Every Aygency system runs from one command centre: a single home for your people and your agents. The agents slot into the tools your team already uses, and the command centre brings their work into one view. Routine work runs on its own. Anything high-impact lands there for the right person to check.",
+        ],
+      },
+      {
+        heading: "What UK guidance says about oversight",
+        paragraphs: [
+          "The UK National Cyber Security Centre's blog on managing the cyber risk of agentic AI (20 August 2026) describes three levels of oversight: human in the loop, where people approve actions before they happen; human on the loop, where people monitor and can step in; and human out of the loop. It advises documenting red lines, making sure approvals are guaranteed and gated, logging agent activity, and always being able to halt an agent immediately. Every Aygency system is built on those controls.",
+          "The ICO's guidance on AI and data protection adds a test: if a reviewer just agrees with the system without judgement or challenge, the decisions are effectively solely automated, so reviewers need the authority to override the AI's output. That is why our agents attach their reasoning and context to each high-impact action, so the person approving can genuinely check, change or decline it.",
+        ],
+        links: [
+          { href: "https://www.ncsc.gov.uk/blogs/managing-the-cyber-risk-of-agentic-ai", label: "Read the NCSC blog on agentic AI" },
+          { href: "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/how-do-we-ensure-individual-rights-in-our-ai-systems/", label: "Read the ICO guidance on human oversight" },
+          { href: "/insights/human-in-the-loop-vs-on-the-loop-ai-agents", label: "Human in the loop or human on the loop: which do my AI agents need?" },
         ],
       },
       {
         heading: "What it looks like in practice",
         paragraphs: [
-          "An Outreach agent drafts follow-ups to a list of warm leads. The routine ones go out under the rules you agreed. The note to your largest prospect waits in the command centre. You read it, tweak a line, and approve. Five minutes of your time instead of an afternoon.",
+          "An Outreach agent drafts follow-ups to warm leads. Routine ones go out under the rules you agreed. The note to your largest prospect waits in the command centre until you approve it.",
+          "Control does not have to cost the time you are trying to save. In one deployment, a workflow that took about 4 hours a week now runs in about 12 minutes.",
         ],
       },
       {
-        heading: "Built for confidence",
+        heading: "Start careful, then hand over more",
         paragraphs: [
-          "Agents are designed to escalate rather than guess. Where a situation is new or unclear, they bring it to a person with the context attached. We monitor every system and tune it every month, so it keeps getting more reliable.",
+          "Most businesses start with tighter approvals and widen them for low-risk, reversible work once an agent has proved itself. You decide the pace, and high-impact actions can stay with a person for good. Where a situation is new or unclear, agents escalate rather than guess.",
+        ],
+        links: [
+          { href: "/insights/what-happens-after-ai-agents-go-live", label: "What happens after an AI agent goes live?" },
         ],
       },
       nextStep(
@@ -472,16 +496,16 @@ export const answerPosts: InsightPost[] = [
     ],
     faqs: [
       {
-        q: "Will AI agents send emails or payments without my approval?",
-        a: "Only if you have agreed they can. You choose which actions need sign-off, and high-impact actions always come to a person first.",
+        q: "Will AI agents send emails or make payments without my approval?",
+        a: "Not unless you have agreed they can. Payments, refunds and messages to important clients are high-impact, so the agent prepares them and a person approves them in the command centre first.",
       },
       {
-        q: "Can I switch an agent off?",
-        a: "Yes. Every system has a kill-switch and can be rolled back to a known-good state.",
+        q: "Can I stop an AI agent straight away?",
+        a: "Yes. Any Aygency agent can be paused or stopped instantly, and full logs show exactly what it did up to that point.",
       },
       {
-        q: "How do I know what the agents have done?",
-        a: "The command centre shows every action, and the CEO Agent gives you a clear summary of what is working and what needs attention.",
+        q: "How do I make sure approving is a real check and not a rubber stamp?",
+        a: "Each high-impact action arrives with the agent's reasoning and context attached, so the person approving can check it, edit it or decline it. The ICO says reviewers need the authority to override an AI system's output for human oversight to be meaningful.",
       },
     ],
   },
@@ -825,6 +849,7 @@ export const answerPosts: InsightPost[] = [
         ],
         links: [
           { href: "/insights/are-ai-agents-safe-with-business-data", label: "Is it safe to give AI agents your business data?" },
+          { href: "/insights/how-to-stay-in-control-of-ai-agents", label: "How do I stay in control of what AI agents do?" },
         ],
       },
       {
@@ -922,6 +947,7 @@ export const answerPosts: InsightPost[] = [
         ],
         links: [
           { href: "/insights/how-long-to-deploy-ai-agents", label: "How long does it take to deploy AI agents?" },
+          { href: "/insights/how-to-stay-in-control-of-ai-agents", label: "How do I stay in control of what AI agents do?" },
         ],
       },
       nextStep(
