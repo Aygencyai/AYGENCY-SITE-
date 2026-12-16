@@ -59,6 +59,10 @@ const articlePosts: InsightPost[] = [
           "If you’re replacing one repetitive task, buy automation. If you’re trying to run a function without hiring a department for it, automation will frustrate you and an agent system will fit.",
           "It changes the economics, too. A script is finished the day it ships. An agent system is worth running, because it gets better the longer it does. That’s a different kind of purchase, and it’s the one most businesses actually need.",
         ],
+        links: [
+          { href: "/insights/ai-agents-vs-zapier-make-n8n", label: "AI agents vs Zapier, Make or n8n: which does my business need?" },
+          { href: "/insights/what-is-an-ai-agent-system", label: "What is an AI agent system, and how is it different from a chatbot?" },
+        ],
       },
     ],
   },
@@ -100,6 +104,10 @@ const articlePosts: InsightPost[] = [
         heading: "Built once. Compounding forever.",
         paragraphs: [
           "The build is the on-ramp. The value is in what the system becomes after it. So when you’re weighing one up, the question isn’t only what it does on day one. It’s what it’ll have taught itself by day ninety, and whether someone’s making sure that’s the right thing.",
+        ],
+        links: [
+          { href: "/insights/how-ai-agents-help-businesses-scale", label: "How do AI agents help businesses scale?" },
+          { href: "/insights/what-happens-after-ai-agents-go-live", label: "What happens after AI agents go live?" },
         ],
       },
     ],
