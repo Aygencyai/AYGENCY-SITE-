@@ -103,6 +103,7 @@ export const answerPosts: InsightPost[] = [
           { href: "/insights/ai-agent-credit-control-chasing", label: "Can an AI agent chase unpaid invoices without upsetting my customers?" },
           { href: "/insights/ai-agent-bank-reconciliation", label: "Can an AI agent reconcile our bank transactions every day?" },
           { href: "/insights/ai-agent-crm-updates", label: "Can an AI agent keep our CRM up to date after every call and email?" },
+          { href: "/insights/ai-agent-appointment-scheduling", label: "Can an AI agent book and reschedule client appointments for us?" },
           { href: "/insights/how-ai-agents-help-businesses-scale", label: "How do AI agents help businesses scale?" },
           { href: "/insights/admin-assistant-vs-ai-agents", label: "Should I hire an admin assistant or use AI agents?" },
         ],
@@ -391,6 +392,7 @@ export const answerPosts: InsightPost[] = [
           { href: "/insights/back-office-tasks-ai-agents-can-take-over", label: "Which back-office tasks can AI agents take over?" },
           { href: "/insights/which-department-to-automate-first", label: "Which part of my business should I hand to AI agents first?" },
           { href: "/insights/how-ai-agents-help-businesses-scale", label: "How do AI agents help businesses scale?" },
+          { href: "/insights/ai-agent-appointment-scheduling", label: "Can an AI agent book and reschedule client appointments for us?" },
         ],
       },
       {
@@ -1705,6 +1707,7 @@ export const answerPosts: InsightPost[] = [
           { href: "/insights/back-office-tasks-ai-agents-can-take-over", label: "Which back-office tasks can AI agents take over?" },
           { href: "/insights/ai-agent-permissions-for-small-business", label: "What should an AI agent be allowed to do without asking?" },
           { href: "/insights/do-ai-agents-change-how-your-team-works", label: "Do AI agents mean changing how my team works?" },
+          { href: "/insights/ai-agent-appointment-scheduling", label: "Can an AI agent book and reschedule client appointments for us?" },
         ],
       },
       nextStep(
@@ -1726,6 +1729,96 @@ export const answerPosts: InsightPost[] = [
       {
         q: "Can the agent fix duplicates and out-of-date records?",
         a: "Yes. It flags duplicates, gaps and details that have changed, corrects routine ones under the rules you set, and leaves anything uncertain, such as merging two records, for a person to confirm.",
+      },
+    ],
+  },
+  {
+    slug: "ai-agent-appointment-scheduling",
+    title: "Can an AI agent book and reschedule client appointments for us?",
+    excerpt:
+      "Yes. An AI agent can book and reschedule client appointments for you: reading requests from email and web forms, offering free slots from your shared calendar, moving bookings when plans change and sending reminders, all under the rules your business sets. Aygency builds the agent around the calendar, inbox and booking tools your team already uses, so nobody spends the day agreeing times by email.",
+    metaDescription:
+      "Yes. An Aygency agent books and reschedules client appointments from email and forms, checks your calendar and sends reminders, under your rules.",
+    date: "17 December 2026",
+    updated: "17 December 2026",
+    readTime: "4 min read",
+    content: [
+      {
+        heading: "What the agent does with every booking request",
+        paragraphs: [
+          "Read: the agent picks up booking requests from email, web forms and messages, and works out what the client needs. Offer: it checks the shared calendar and proposes times that fit, with the right person. Confirm: once the client picks a slot, it books it, sends the confirmation and logs it against the client record. Reschedule: when a client asks to move, it offers new times and updates every calendar involved. Remind: it sends a reminder before the appointment, so clients arrive with the details they need.",
+        ],
+      },
+      {
+        heading: "Booking by hand vs with an Aygency agent",
+        paragraphs: [
+          "By hand: requests wait in the inbox until someone is free, and agreeing one time can take a chain of emails.",
+          "With an Aygency agent: every request gets real free times within minutes, at any hour, and changes land in the calendar at once, without another admin hire.",
+        ],
+      },
+      {
+        heading: "It works with the calendar you already use",
+        paragraphs: [
+          "Google Calendar's help guide on appointment schedules covers buffer time between appointments, a daily booking limit, checks against your calendars to avoid double-booking, and up to five reminders per appointment. The agent follows settings like these and adds what a booking page cannot: reading an email that says \"can we move Thursday to next week?\" and acting on it.",
+          "It uses the calendars, booking rules and tools your team already has. Nobody learns a new system.",
+        ],
+        links: [
+          { href: "https://support.google.com/calendar/answer/10729749", label: "Google Calendar Help: Create an appointment schedule" },
+        ],
+      },
+      {
+        heading: "Reminders that clients welcome",
+        paragraphs: [
+          "The ICO explains that an appointment reminder is a service message, not direct marketing, as long as it is for information only and contains nothing promotional. The agent keeps confirmations and reminders factual and clear, just as clients want.",
+        ],
+        links: [
+          { href: "https://ico.org.uk/for-organisations/advice-for-small-organisations/direct-marketing-and-data-protection/marketing-and-data-protection-in-detail/", label: "ICO: Marketing and data protection in detail" },
+        ],
+      },
+      {
+        heading: "What it looks like in practice",
+        paragraphs: [
+          "A client emails on Sunday evening asking to move Tuesday's 10am meeting to later in the week. Within the rules you set, the agent checks the adviser's calendar, offers two free slots, books the one the client picks and updates the invite for everyone. On Monday morning the adviser sees the change in the command centre, already done.",
+          "Repetitive admin like this is where time comes back fastest: a workflow that took about 4 hours a week now runs in about 12 minutes.",
+        ],
+      },
+      {
+        heading: "Worth knowing",
+        paragraphs: [
+          "In discovery we agree the rules: which appointment types the agent books on its own, how much notice a change needs, and which requests go straight to a named person, such as a complaint or an urgent same-day request.",
+          "You stay in control throughout: human approval before high-impact actions such as cancelling a client's appointment, limited access to only the calendars and inbox the job needs, full logs of every booking and change, the ability to pause or stop the agent instantly, and written red lines it cannot cross, such as never booking outside the hours you set.",
+        ],
+      },
+      {
+        heading: "Related questions",
+        paragraphs: [
+          "Go deeper on back-office work.",
+        ],
+        links: [
+          { href: "/insights/back-office-tasks-ai-agents-can-take-over", label: "Which back-office tasks can AI agents take over?" },
+          { href: "/insights/admin-assistant-vs-ai-agents", label: "Should I hire an admin assistant or use AI agents?" },
+          { href: "/insights/ai-agent-crm-updates", label: "Can an AI agent keep our CRM up to date after every call and email?" },
+        ],
+      },
+      nextStep(
+        "Next step",
+        "Scheduling is one of the back-office jobs Aygency's agents take on first: it runs every day and grows with every new client. See what back-office agents do, or talk to us about your diary.",
+        "/services/back-office-agents",
+        "See back-office agents",
+      ),
+    ],
+    faqs: [
+      {
+        q: "Will the AI agent cancel client appointments without asking?",
+        a: "No. Cancelling a client's appointment is a high-impact action, so it waits for a person's approval in the command centre. Routine moves to another free slot follow the rules you agree with us.",
+      },
+      {
+        q: "Do we need new booking software for an AI agent?",
+        a: "No. The agent works with the calendar, inbox and booking tools you already use, with access limited to the calendars the job needs.",
+      },
+      {
+        q: "Can the agent book appointments for a whole team?",
+        a: "Yes. It checks each person's availability, books the right person for each appointment type and keeps every calendar in step when something moves.",
       },
     ],
   },
