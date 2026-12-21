@@ -104,6 +104,7 @@ export const answerPosts: InsightPost[] = [
           { href: "/insights/ai-agent-bank-reconciliation", label: "Can an AI agent reconcile our bank transactions every day?" },
           { href: "/insights/ai-agent-crm-updates", label: "Can an AI agent keep our CRM up to date after every call and email?" },
           { href: "/insights/ai-agent-appointment-scheduling", label: "Can an AI agent book and reschedule client appointments for us?" },
+          { href: "/insights/ai-agent-payroll-inputs", label: "Can an AI agent prepare our payroll inputs for the accountant?" },
           { href: "/insights/how-ai-agents-help-businesses-scale", label: "How do AI agents help businesses scale?" },
           { href: "/insights/admin-assistant-vs-ai-agents", label: "Should I hire an admin assistant or use AI agents?" },
         ],
@@ -1535,6 +1536,7 @@ export const answerPosts: InsightPost[] = [
           { href: "/insights/ai-agent-bank-reconciliation", label: "Can an AI agent reconcile our bank transactions every day?" },
           { href: "/insights/ai-agent-month-end-close", label: "Can an AI agent do our month-end close?" },
           { href: "/insights/ai-agent-vat-return-preparation", label: "Can an AI agent prepare our VAT return figures?" },
+          { href: "/insights/ai-agent-payroll-inputs", label: "Can an AI agent prepare our payroll inputs for the accountant?" },
         ],
       },
       nextStep(
@@ -1616,6 +1618,7 @@ export const answerPosts: InsightPost[] = [
           { href: "/insights/ai-agent-month-end-close", label: "Can an AI agent do our month-end close?" },
           { href: "/insights/ai-agent-invoice-processing", label: "Can an AI agent process supplier invoices end to end?" },
           { href: "/insights/ai-agent-expense-claims", label: "Can an AI agent handle staff expense claims?" },
+          { href: "/insights/ai-agent-payroll-inputs", label: "Can an AI agent prepare our payroll inputs for the accountant?" },
         ],
       },
       nextStep(
@@ -1819,6 +1822,94 @@ export const answerPosts: InsightPost[] = [
       {
         q: "Can the agent book appointments for a whole team?",
         a: "Yes. It checks each person's availability, books the right person for each appointment type and keeps every calendar in step when something moves.",
+      },
+    ],
+  },
+  {
+    slug: "ai-agent-payroll-inputs",
+    title: "Can an AI agent prepare our payroll inputs for the accountant?",
+    excerpt:
+      "Yes. An AI agent can prepare your payroll inputs for the accountant: gathering hours, leave, sickness, starters, leavers and approved pay changes from the tools you already use, checking them against the last pay period, flagging anything unusual and putting everything in the format your accountant or payroll bureau asks for. Aygency builds the agent around your existing timesheets, HR records and payroll provider, and a person approves the inputs before anything is sent.",
+    metaDescription:
+      "Yes. An Aygency agent gathers hours, leave, starters, leavers and pay changes, checks them and prepares payroll inputs for your accountant to approve.",
+    date: "21 December 2026",
+    updated: "21 December 2026",
+    readTime: "4 min read",
+    content: [
+      {
+        heading: "What the agent does before every payroll run",
+        paragraphs: [
+          "Gather: the agent collects hours from timesheets, leave and sickness from HR records, starter and leaver details, expense claims and approved pay changes from email, spreadsheets and your HR or payroll tools. Check: it compares each figure with the last pay period and flags anything that stands out, such as a sudden jump in overtime, leave that does not match what was approved, or a starter with no details yet. Chase: where a manager still owes an approval, it sends that manager a reminder before the cut-off. Prepare: it puts everything into the format your accountant or payroll bureau asks for, with a short note of what changed since last time and what still needs a decision.",
+        ],
+      },
+      {
+        heading: "Payroll inputs by hand vs with an Aygency agent",
+        paragraphs: [
+          "By hand: someone chases timesheets and leave forms, copies figures between spreadsheets and checks them against last month in the days before the deadline.",
+          "With an Aygency agent: inputs are collected through the pay period, every change is checked as it arrives, and the accountant receives one clean, checked file. As the team grows, payroll inputs keep pace without another admin hire.",
+        ],
+      },
+      {
+        heading: "Clean records for every payroll",
+        paragraphs: [
+          "GOV.UK's guidance on keeping payroll records says employers must keep records of what they pay employees and the deductions they make, employee leave and sickness absences, and taxable expenses or benefits, and must keep them for 3 years from the end of the tax year they relate to. The agent helps here: every input it gathers is logged with where it came from, so the records behind each pay period are complete and easy to find.",
+          "GOV.UK's running payroll guide explains that every time employees are paid, payroll software records their pay, calculates deductions such as tax and National Insurance, produces payslips and reports pay and deductions to HMRC. The agent prepares the inputs that go into that process. Your accountant or payroll provider still runs the payroll and makes the submissions.",
+        ],
+        links: [
+          { href: "https://www.gov.uk/paye-for-employers/keeping-records", label: "GOV.UK: PAYE and payroll for employers, keeping records" },
+          { href: "https://www.gov.uk/running-payroll", label: "GOV.UK: Running payroll" },
+        ],
+      },
+      {
+        heading: "Payroll data handled with care",
+        paragraphs: [
+          "Payroll inputs are personal data about your staff, so we treat them carefully. Our work is privacy-first and GDPR-aligned, with a data processing agreement available, and the agent gets limited access to only the timesheets, HR records and inbox the job needs.",
+        ],
+      },
+      {
+        heading: "What it looks like in practice",
+        paragraphs: [
+          "The payroll cut-off is Tuesday. On Monday the agent has collected every timesheet, added two new starters, recorded a week of approved leave and flagged one overtime figure that is well above the usual level. A manager confirms the overtime, the office manager approves the file in the command centre, and the accountant receives it a day early with a note of every change.",
+          "Repetitive back-office work is where time comes back fastest. In one deployment, a single agent saved a business over 100 hours of work.",
+        ],
+      },
+      {
+        heading: "Worth knowing",
+        paragraphs: [
+          "In discovery we agree the cut-off dates, the format your accountant wants and which items always go to a named person, such as a bonus, a backdated pay change or a leaver's final pay. Pay decisions stay with you, and payroll calculations and submissions stay with your accountant or provider.",
+          "You stay in control throughout: human approval before high-impact actions such as sending the payroll inputs, limited access to only the payroll data the job needs, full logs of every figure and change, the ability to pause or stop the agent instantly, and written red lines it cannot cross, such as never changing an employee's pay on its own.",
+        ],
+      },
+      {
+        heading: "Related questions",
+        paragraphs: [
+          "Go deeper on back-office and finance work agents can take on.",
+        ],
+        links: [
+          { href: "/insights/back-office-tasks-ai-agents-can-take-over", label: "Which back-office tasks can AI agents take over?" },
+          { href: "/insights/ai-agent-expense-claims", label: "Can an AI agent handle staff expense claims?" },
+          { href: "/insights/ai-agent-vat-return-preparation", label: "Can an AI agent prepare our VAT return figures?" },
+        ],
+      },
+      nextStep(
+        "Next step",
+        "Payroll inputs are one of the back-office jobs Aygency's agents take on first: they repeat every pay period and grow with every new hire. See what back-office agents do, or talk to us about how your payroll inputs come together.",
+        "/services/back-office-agents",
+        "See back-office agents",
+      ),
+    ],
+    faqs: [
+      {
+        q: "Will the AI agent run our payroll or send anything to HMRC?",
+        a: "No. The agent prepares and checks the inputs. Your accountant or payroll provider still runs the payroll, produces payslips and makes the submissions to HMRC.",
+      },
+      {
+        q: "Do we need new payroll software for an AI agent to prepare the inputs?",
+        a: "No. The agent works with the timesheets, HR records, spreadsheets and payroll tools you already use, with access limited to what the job needs.",
+      },
+      {
+        q: "Who approves the payroll inputs before they go to the accountant?",
+        a: "A person you choose. Sending the payroll inputs is treated as a high-impact action, so the checked file waits for approval in the command centre first.",
       },
     ],
   },
