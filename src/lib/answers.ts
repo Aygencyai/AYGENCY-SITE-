@@ -78,10 +78,11 @@ export const answerPosts: InsightPost[] = [
     slug: "back-office-tasks-ai-agents-can-take-over",
     title: "Which back-office tasks can AI agents take over in a small business?",
     excerpt:
-      "AI agents can take over most of the repetitive back-office work that slows a small business down: data entry, invoices, reconciliation, chasing documents, onboarding, reporting and scheduling. If someone does the same task the same way every week, an agent can usually do it faster and more consistently. That is where Aygency starts, because clearing the back office is what frees a business to scale.",
+      "AI agents can take over most of the repetitive back-office tasks in a small business: data entry, invoices, bank reconciliation, chasing documents, client onboarding, reporting and scheduling. If your team does it the same way every week, an agent can usually do it faster and more consistently, while you approve anything high-impact. That is where Aygency starts.",
     metaDescription:
       "AI agents can take over repetitive back-office work in a small business: data entry, invoices, reconciliation, document chasing, reporting and scheduling.",
     date,
+    updated: "22 December 2026",
     readTime: "4 min read",
     content: [
       {
@@ -89,6 +90,25 @@ export const answerPosts: InsightPost[] = [
         paragraphs: [
           "Document processing and data entry: reading invoices, receipts, forms and contracts, and putting the right details into the right system. Invoice processing and reconciliation: matching payments to invoices, flagging mismatches, and chasing what is overdue. Document chasing and client onboarding: requesting what is missing, following up politely, and filing it when it arrives.",
           "Reporting: pulling numbers from several tools into the weekly or monthly report someone used to build by hand. Scheduling: booking, rebooking and reminding. Inbox triage: sorting what comes in, answering the routine and routing the rest.",
+        ],
+      },
+      {
+        heading: "Which task to hand over first",
+        paragraphs: [
+          "Pick a task that happens every week, takes real hours, follows a pattern your team already knows and is easy to check. The National Cyber Security Centre advises organisations adopting agentic AI to start small, with low-risk tasks. Sorting incoming documents or drafting a weekly report is a strong first step, with payments and commitments staying behind your approval.",
+          "The time adds up quickly. With Aygency, a workflow that took about 4 hours a week now runs in about 12 minutes.",
+        ],
+        links: [
+          { href: "https://www.ncsc.gov.uk/blogs/thinking-carefully-before-adopting-agentic-ai", label: "NCSC: Thinking carefully before adopting agentic AI" },
+        ],
+      },
+      {
+        heading: "Admin is where UK businesses put AI to work",
+        paragraphs: [
+          "The government's AI adoption survey of 3,503 UK businesses, published in October 2026, found that 32% were using at least one AI technology, up from 16% in 2025. Among those using or planning to use AI, administration was the most common place for it, at 81%. Skills were the sticking point: 67% of businesses that had adopted AI said limited skills, expertise or knowledge affected them. That is the gap Aygency fills, by building the agents around your workflow and continuing to run and improve them.",
+        ],
+        links: [
+          { href: "https://www.gov.uk/government/publications/ai-adoption-survey-2026/ai-adoption-survey-report-2026-executive-summary", label: "GOV.UK: AI adoption survey report 2026" },
         ],
       },
       {
@@ -138,8 +158,8 @@ export const answerPosts: InsightPost[] = [
         a: "No. Agents connect to the systems you already use, so there is nothing new for your team to learn.",
       },
       {
-        q: "Can we add more agents later?",
-        a: "Yes. We start with the biggest bottleneck, then add agents as the business grows and new work comes into view.",
+        q: "Which back-office task should we hand over first?",
+        a: "The one that takes the most hours, follows a clear pattern and is easy to check. We map your workflows with you to find it, then add agents as the business grows.",
       },
     ],
   },
