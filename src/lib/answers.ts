@@ -127,6 +127,7 @@ export const answerPosts: InsightPost[] = [
           { href: "/insights/ai-agent-payroll-inputs", label: "Can an AI agent prepare our payroll inputs for the accountant?" },
           { href: "/insights/how-ai-agents-help-businesses-scale", label: "How do AI agents help businesses scale?" },
           { href: "/insights/admin-assistant-vs-ai-agents", label: "Should I hire an admin assistant or use AI agents?" },
+          { href: "/insights/ai-agent-new-supplier-checks", label: "Can an AI agent check a new supplier's details before we pay them?" },
         ],
       },
       {
@@ -1220,6 +1221,7 @@ export const answerPosts: InsightPost[] = [
           { href: "/insights/ai-agent-bank-reconciliation", label: "Can an AI agent reconcile our bank transactions every day?" },
           { href: "/insights/ai-agent-month-end-close", label: "Can an AI agent do our month-end close?" },
           { href: "/insights/ai-agent-expense-claims", label: "Can an AI agent handle staff expense claims?" },
+          { href: "/insights/ai-agent-new-supplier-checks", label: "Can an AI agent check a new supplier's details before we pay them?" },
         ],
       },
       nextStep(
@@ -1388,6 +1390,7 @@ export const answerPosts: InsightPost[] = [
           { href: "/insights/back-office-tasks-ai-agents-can-take-over", label: "Which back-office tasks can AI agents take over?" },
           { href: "/insights/ai-agent-month-end-close", label: "Can an AI agent do our month-end close?" },
           { href: "/insights/ai-agent-expense-claims", label: "Can an AI agent handle staff expense claims?" },
+          { href: "/insights/ai-agent-new-supplier-checks", label: "Can an AI agent check a new supplier's details before we pay them?" },
         ],
       },
       nextStep(
@@ -1930,6 +1933,86 @@ export const answerPosts: InsightPost[] = [
       {
         q: "Who approves the payroll inputs before they go to the accountant?",
         a: "A person you choose. Sending the payroll inputs is treated as a high-impact action, so the checked file waits for approval in the command centre first.",
+      },
+    ],
+  },
+  {
+    slug: "ai-agent-new-supplier-checks",
+    title: "Can an AI agent check a new supplier's details before we pay them?",
+    excerpt:
+      "Yes. An AI agent can check a new supplier's details before you pay them: gathering what the supplier has sent, comparing it with the Companies House register and GOV.UK's VAT number checker, and flagging anything that does not agree. Aygency builds the agent around your existing inbox and accounting software, and a person approves before a supplier is added or paid.",
+    metaDescription:
+      "Yes. An Aygency agent checks new supplier details against Companies House and GOV.UK VAT records, flags mismatches and waits for your approval.",
+    date: "24 December 2026",
+    updated: "24 December 2026",
+    readTime: "3 min read",
+    content: [
+      {
+        heading: "What the agent does when a new supplier arrives",
+        paragraphs: [
+          "Gather: the agent collects the supplier's name, address, company number, VAT number and payment details from their email, form or first invoice. Check: it compares them with the official records and with each other. Chase: if something is missing, it drafts a short request to the supplier. Present: it puts one summary in front of the person who decides, showing what matched, what did not and where each detail came from.",
+        ],
+      },
+      {
+        heading: "What gets checked, and against what",
+        paragraphs: [
+          "Company details: GOV.UK's Get information about a company service gives free details including the registered address, date of incorporation, officers, previous company names and insolvency information. The agent compares these with what the supplier sent.",
+          "VAT number: GOV.UK's Check a UK VAT number service shows whether a number is valid, plus the name and address of the business it is registered to. UK VAT-registered businesses can also use it to prove when they checked.",
+          "Payment details: the agent compares them with the invoice and anything already on file, and asks a named person to confirm them with a contact you already trust.",
+        ],
+        links: [
+          { href: "https://www.gov.uk/get-information-about-a-company", label: "GOV.UK: Get information about a company" },
+          { href: "https://www.gov.uk/check-uk-vat-number", label: "GOV.UK: Check a UK VAT number" },
+        ],
+      },
+      {
+        heading: "Supplier set-up by hand vs with an Aygency agent",
+        paragraphs: [
+          "By hand: someone searches two websites, copies details into the accounting system and remembers to ask for whatever is missing, in between other work.",
+          "With an Aygency agent: every new supplier gets the same checks, the evidence is saved with the record, and your team only spends time on the decision. As you add suppliers, the standard stays the same without more admin.",
+        ],
+      },
+      {
+        heading: "What it looks like in practice",
+        paragraphs: [
+          "A new packaging supplier emails their first invoice. The agent finds the company on the register, confirms the VAT number is valid, and notes that the invoice address differs from the registered office. It drafts a question to the supplier for your approval, then presents the reply so the office manager can approve the new record in the command centre.",
+        ],
+      },
+      {
+        heading: "Worth knowing",
+        paragraphs: [
+          "Official records are a strong starting point, and your judgement completes the picture. In discovery we agree which suppliers need extra checks, who approves them and what the agent must always hand to a person. Companies House also offers free email alerts when a company changes details such as a director or address.",
+          "You stay in control throughout: human approval before high-impact actions such as adding or paying a supplier, limited access to only what the job needs, full logs of every check, the ability to pause or stop the agent instantly, and written red lines it cannot cross, such as never changing bank details on its own. Our work is privacy-first and GDPR-aligned, with a data processing agreement available.",
+        ],
+      },
+      {
+        heading: "Related questions",
+        paragraphs: ["Go deeper on back-office and finance work agents can take on."],
+        links: [
+          { href: "/insights/ai-agent-invoice-processing", label: "Can an AI agent process supplier invoices end to end?" },
+          { href: "/insights/ai-agent-bank-reconciliation", label: "Can an AI agent reconcile our bank transactions every day?" },
+          { href: "/insights/back-office-tasks-ai-agents-can-take-over", label: "Which back-office tasks can AI agents take over?" },
+        ],
+      },
+      nextStep(
+        "Next step",
+        "Supplier checks are a natural back-office job for an agent: the same steps every time, with a clear decision at the end. See what back-office agents do, or talk to us about how new suppliers reach your books today.",
+        "/services/back-office-agents",
+        "See back-office agents",
+      ),
+    ],
+    faqs: [
+      {
+        q: "Can the AI agent add a supplier or pay them on its own?",
+        a: "No. Adding and paying a supplier are high-impact actions, so the agent prepares the checks and a person you choose approves.",
+      },
+      {
+        q: "What if a supplier is a sole trader with no company number?",
+        a: "Not every supplier is a registered company. The agent records that there is no company number, runs the VAT check where there is a VAT number, and passes the supplier to a person with the details it has.",
+      },
+      {
+        q: "Do we need new accounting software for this?",
+        a: "No. The agent works with the inbox, spreadsheets and accounting software you already use, with access limited to what the job needs.",
       },
     ],
   },
