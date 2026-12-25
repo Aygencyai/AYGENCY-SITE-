@@ -34,16 +34,17 @@ export default function Hero() {
           <div className="flex flex-col lg:flex-row lg:items-center lg:gap-8">
             {/* Left: text content */}
             <div className="lg:w-[55%] flex-shrink-0">
-              <motion.p
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                transition={{ duration: 0.6, delay: 0.2 }}
-                className="font-mono text-xs tracking-[0.2em] uppercase text-cyan mb-8"
-              >
-                {`// AI agent systems for growing businesses`}
-              </motion.p>
-
+              {/* The eyebrow sits inside the h1 so the heading names the brand and what it does.
+                  The slashes come from CSS, so they stay out of the heading text. */}
               <h1 className="font-heading text-[28px] min-[400px]:text-[36px] sm:text-[48px] lg:text-[52px] xl:text-[64px] font-bold uppercase leading-[0.95] text-white">
+                <motion.span
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  transition={{ duration: 0.6, delay: 0.2 }}
+                  className="block font-mono text-xs font-normal tracking-[0.2em] uppercase text-cyan mb-8 before:content-['//_']"
+                >
+                  Aygency: AI agent systems for growing UK businesses
+                </motion.span>{" "}
                 {headingLines.map((line, lineIdx) => {
                   const wordOffset = headingLines.slice(0, lineIdx).reduce((sum, l) => sum + l.length, 0);
                   return (
@@ -57,7 +58,7 @@ export default function Hero() {
                           variants={wordVariants}
                           className="inline-block mr-[0.3em]"
                         >
-                          {word}
+                          {word}{" "}
                         </motion.span>
                       ))}
                     </span>

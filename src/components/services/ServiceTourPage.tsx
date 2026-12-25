@@ -109,8 +109,8 @@ export default function ServiceTourPage({ content }: { content: ServiceTourConte
           <motion.div {...reveal()}>
             <p className={`${label} text-cyan mb-5`}>{`// ${content.eyebrow}`}</p>
             <h1 className="font-heading text-[2.5rem] sm:text-[3.25rem] lg:text-[4.5rem] leading-[0.98] tracking-[-0.01em] uppercase font-bold text-white">
-              <span className="block">{content.promise[0]}</span>
-              <span className="block">{content.promise[1]}</span>
+              <span className="block">{content.promise[0]}</span>{" "}
+              <span className="block">{content.promise[1]}</span>{" "}
               <span className="block text-cyan">{content.promise[2]}</span>
             </h1>
             <p className={`${bodyText} mt-5 lg:mt-7 max-w-2xl`}>{content.intro}</p>
