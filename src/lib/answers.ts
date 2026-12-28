@@ -1476,6 +1476,7 @@ export const answerPosts: InsightPost[] = [
           { href: "/insights/ai-agent-credit-control-chasing", label: "Can an AI agent chase unpaid invoices without upsetting my customers?" },
           { href: "/insights/ai-agent-expense-claims", label: "Can an AI agent handle staff expense claims?" },
           { href: "/insights/ai-agent-vat-return-preparation", label: "Can an AI agent prepare our VAT return figures?" },
+          { href: "/insights/ai-agent-year-end-accounts-pack", label: "Can an AI agent prepare our year-end accounts information for the accountant?" },
         ],
       },
       nextStep(
@@ -1642,6 +1643,7 @@ export const answerPosts: InsightPost[] = [
           { href: "/insights/ai-agent-invoice-processing", label: "Can an AI agent process supplier invoices end to end?" },
           { href: "/insights/ai-agent-expense-claims", label: "Can an AI agent handle staff expense claims?" },
           { href: "/insights/ai-agent-payroll-inputs", label: "Can an AI agent prepare our payroll inputs for the accountant?" },
+          { href: "/insights/ai-agent-year-end-accounts-pack", label: "Can an AI agent prepare our year-end accounts information for the accountant?" },
         ],
       },
       nextStep(
@@ -1912,6 +1914,7 @@ export const answerPosts: InsightPost[] = [
           { href: "/insights/back-office-tasks-ai-agents-can-take-over", label: "Which back-office tasks can AI agents take over?" },
           { href: "/insights/ai-agent-expense-claims", label: "Can an AI agent handle staff expense claims?" },
           { href: "/insights/ai-agent-vat-return-preparation", label: "Can an AI agent prepare our VAT return figures?" },
+          { href: "/insights/ai-agent-year-end-accounts-pack", label: "Can an AI agent prepare our year-end accounts information for the accountant?" },
         ],
       },
       nextStep(
@@ -2015,5 +2018,95 @@ export const answerPosts: InsightPost[] = [
         a: "No. The agent works with the inbox, spreadsheets and accounting software you already use, with access limited to what the job needs.",
       },
     ],
+  },
+  {
+    slug: "ai-agent-year-end-accounts-pack",
+    title: "Can an AI agent prepare our year-end accounts information for the accountant?",
+    excerpt: "Yes. An AI agent can prepare your year-end accounts information for the accountant by gathering a full financial year's records, checking them against the accountant's list and drafting an organised pack. Aygency builds the agent around the accounting software and files your business already uses, and a person approves the pack in the command centre before it goes to your accountant.",
+    metaDescription: "Yes. An Aygency agent gathers your full year's records and drafts the year-end pack, ready for your approval before it goes to your accountant.",
+    date: "28 December 2026",
+    updated: "28 December 2026",
+    readTime: "3 min read",
+    content: [
+      {
+        heading: "What goes into a year-end pack",
+        paragraphs: [
+          "GOV.UK says a company's statutory accounts are prepared from its financial records at the end of its financial year. For a private limited company, GOV.UK lists accounting records including money received and spent, assets, debts owed by or to the company, and stock at the end of the financial year.",
+          "Aygency starts with the checklist your accountant already sends. The agent then collects bank statements, sales invoices, supplier bills, receipts, payroll summaries, loan statements and stock records for that financial year, and organises each item under the heading your accountant expects."
+        ],
+        links: [
+          {
+            href: "https://www.gov.uk/annual-accounts",
+            label: "GOV.UK: Prepare annual accounts for a private limited company"
+          },
+          {
+            href: "https://www.gov.uk/running-a-limited-company/company-and-accounting-records",
+            label: "GOV.UK: Company and accounting records"
+          }
+        ]
+      },
+      {
+        heading: "How the agent checks the year's records",
+        paragraphs: [
+          "The agent compares the documents it finds with the entries in your accounting software, then lists any missing statement, unreconciled transaction or unsupported figure. It drafts a request for each missing item to the colleague who holds it, and your team approves those requests before they are sent.",
+          "Each figure in the draft year-end pack links back to its source document, so your accountant can follow the trail quickly. The agent also notes annual items for the accountant to review, such as equipment bought during the year or loans taken out, without changing the books."
+        ]
+      },
+      {
+        heading: "Year-end preparation by hand vs with an Aygency agent",
+        paragraphs: [
+          "By hand: someone searches email threads, shared folders and accounting reports after the financial year ends, and the accountant waits while further documents are found.",
+          "With an Aygency agent: the agent follows the same year-end checklist every time, keeps the outstanding items in one list and prepares the pack for review. It works like a member of your team, but faster and to a better standard, which leaves your people free to grow the business."
+        ]
+      },
+      {
+        heading: "Keeping you and your accountant in charge",
+        paragraphs: [
+          "Your accountant remains responsible for preparing the annual accounts and making accounting and tax judgements, and a complete pack gives them more time for advice. During discovery, we agree the checklist, the reviewer and the folder your accountant uses.",
+          "You approve high-impact actions, including sending the year-end pack to your accountant. The agent has limited access to the records it needs, keeps full logs of its activity and follows written red lines it cannot cross, and you can pause or stop it instantly. Aygency is privacy-first and GDPR-aligned, with a data processing agreement available.",
+          "Repetitive back-office work is the best place to start removing bottlenecks. In one deployment, a single deployed agent saved a business over 100 hours of work."
+        ]
+      },
+      {
+        heading: "Related questions",
+        paragraphs: [
+          "See how agents prepare other finance work for your bookkeeper and accountant."
+        ],
+        links: [
+          {
+            href: "/insights/ai-agent-month-end-close",
+            label: "Can an AI agent do our month-end close?"
+          },
+          {
+            href: "/insights/ai-agent-vat-return-preparation",
+            label: "Can an AI agent prepare our VAT return figures?"
+          },
+          {
+            href: "/insights/ai-agent-payroll-inputs",
+            label: "Can an AI agent prepare our payroll inputs for the accountant?"
+          }
+        ]
+      },
+      nextStep(
+        "Next step",
+        "Year-end preparation is a clear back-office task to hand to an agent, and the same approach can take on more admin as your business scales. See how our back-office agents work, or talk to us about the records your accountant asks for.",
+        "/services/back-office-agents",
+        "See back-office agents",
+      )
+    ],
+    faqs: [
+      {
+        q: "Will the AI agent file our annual accounts?",
+        a: "The agent prepares the information your accountant needs, and your accountant prepares the annual accounts. Sending the year-end pack to your accountant requires approval from a person in your business."
+      },
+      {
+        q: "What happens if some year-end records are missing?",
+        a: "The agent lists each missing year-end record with the person likely to have it and drafts a request for your approval. Your reviewer can see every outstanding item before approving the pack."
+      },
+      {
+        q: "Can the agent work with our existing accountant's checklist?",
+        a: "Yes. Aygency builds the agent around your accountant's existing checklist and the accounting software, email and shared folders your business already uses."
+      }
+    ]
   },
 ];
