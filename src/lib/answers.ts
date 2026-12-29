@@ -20,57 +20,67 @@ export const answerPosts: InsightPost[] = [
     slug: "what-is-an-ai-agent-system",
     title: "What is an AI agent system, and how is it different from a chatbot?",
     excerpt:
-      "An AI agent system is a team of AI agents that does real work inside your business, not just answers questions. A chatbot replies to whoever is typing. An agent system notices what needs doing across your tools, does it, hands off to the next agent, and asks you before anything high-impact goes ahead.",
+      "An AI agent system is a team of AI agents that carries out work across your business. An AI agent system is different from a chatbot because the agents take action in your existing tools, while a chatbot answers questions in a conversation. Aygency builds each AI agent system around your real workflows, and you approve every high-impact action in your command centre.",
     metaDescription:
-      "An AI agent system is a team of AI agents doing real work in your business. Unlike a chatbot, it acts across your tools and asks before high-impact steps.",
+      "An AI agent system does work across your business tools, while a chatbot answers questions. See how Aygency's agents fit into your existing workflows.",
     date,
+    updated: "29 December 2026",
     readTime: "4 min read",
     content: [
       {
-        heading: "How it works",
+        heading: "How is an AI agent system different from a chatbot?",
         paragraphs: [
-          "Each agent owns one role, the way an employee would. An Operations agent processes documents, invoices and data entry. A Lead Gen agent finds the right prospects. An Outreach agent writes to them in your voice. A Front-Desk agent answers enquiries on any channel. They pass work between them and pull in a person when something needs one.",
-          "Above them sits a CEO Agent. It reads across the whole operation and tells you what is working, what is breaking, and what to do next. Underneath sits the Brain, a private knowledge layer that holds how your business actually runs, so every agent works from the same picture.",
+          "A conversational chatbot writes a reply when someone asks a question, and a person usually carries that reply into the next step of the work. The UK National Cyber Security Centre (NCSC) describes agentic AI as able to access data sources, remember context, make decisions, use tools and take actions to pursue a goal, rather than only producing content or predictions. When a customer emails an order, for example, a chatbot can summarise the email for your team. An AI agent can read the order and its attachment, match the customer and products in your existing system, and prepare the sales order, which a person approves before the customer receives confirmation.",
+        ],
+        links: [
+          { href: "https://www.ncsc.gov.uk/blogs/thinking-carefully-before-adopting-agentic-ai", label: "NCSC: Thinking carefully before adopting agentic AI" },
         ],
       },
       {
-        heading: "Why a chatbot is not the same thing",
+        heading: "How does an AI agent system work?",
         paragraphs: [
-          "A chatbot waits for someone to type. It answers, then forgets. It cannot chase an unpaid invoice, update your CRM, or notice that a supplier has changed its prices. It helps one person in one conversation.",
-          "An agent system is triggered by what happens in your business: a new enquiry, a document landing in an inbox, a deadline coming up. It works inside the software you already use, remembers what it has done, and keeps the whole process moving. That is the difference between a helpful tool and extra capacity.",
+          "Aygency maps your real workflows and builds each agent around one role, as you would brief an employee, so the agent does that work faster and to a better standard. AI agents start when a document arrives or a deadline approaches, and they hand completed steps to the next agent. A CEO Agent reads across the operation and recommends next steps, while every agent uses the Brain, a private knowledge layer about how your business runs.",
+        ],
+        links: [
+          { href: "/insights/whats-included-in-an-ai-agent-system", label: "What's included in an AI agent system?" },
+          { href: "/insights/ai-agents-vs-zapier-make-n8n", label: "AI agents vs Zapier, Make or n8n: which does my business need?" },
+          { href: "/insights/do-ai-agents-change-how-your-team-works", label: "Do AI agents mean changing how my team works?" },
         ],
       },
       {
-        heading: "What it looks like in practice",
+        heading: "Where should a business start with an AI agent system?",
         paragraphs: [
-          "A supplier invoice arrives by email. The Operations agent reads it, matches it to the order, spots that one line does not agree, and drafts a query to the supplier. The payment waits in your command centre for approval. You open one screen, check it, and approve. Nobody retyped anything.",
+          "Aygency starts by removing back-office bottlenecks, such as data entry and invoice processing, which gives your business room to scale. The NCSC recommends starting with a tightly bounded pilot on clearly defined tasks and expanding once you have confidence in the system. With Aygency, a single deployed agent saved a business over 100 hours of work. For supplier invoices, an Aygency agent matches each invoice to its purchase order and delivery note and drafts a query if the details disagree, while you approve every payment in your command centre.",
         ],
       },
       {
-        heading: "Where people stay in the loop",
+        heading: "How do you stay in control of an AI agent system?",
         paragraphs: [
-          "Agents are excellent at structured, repeatable work and at following your rules. Where a judgement call or a high-impact action is involved, we build the approval in from day one, so the system asks rather than guesses.",
+          "Your command centre shows what every agent has done, and high-impact actions wait there until a person approves them. Each Aygency agent has limited access, full logs record every agent's activity, you can pause or stop an agent instantly, and written red lines set boundaries that agents cannot cross. The UK Information Commissioner's Office (ICO) describes an AI agent as combining a language model with tools and memory, and confirms that existing data protection rules apply when agents process personal data.",
+        ],
+        links: [
+          { href: "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/the-ico-s-call-for-evidence-on-agentic-ai/about-agentic-ai/", label: "ICO: About agentic AI" },
         ],
       },
       nextStep(
         "Next step",
-        "Aygency designs agent systems around your real workflows and keeps improving them for as long as they run. See how the pieces fit together, or talk to us about your business.",
-        "/system",
-        "See the system",
+        "Tell Aygency about the back-office work that takes up the most time, and we will show you how back-office agents would fit into your existing workflow.",
+        "/services/back-office-agents",
+        "Back-office agents",
       ),
     ],
     faqs: [
       {
-        q: "Is an AI agent system just a more advanced chatbot?",
-        a: "No. A chatbot answers questions in a conversation. An agent system does the work itself across your tools, coordinates several specialist agents, and asks for approval before high-impact actions.",
+        q: "Can we keep using chatbots alongside an AI agent system?",
+        a: "Yes. Your team can keep using a chatbot for one-off questions, research and drafting, while an AI agent system handles recurring work that moves between emails, documents and business software.",
       },
       {
-        q: "Do I need to understand AI to use one?",
-        a: "No. Aygency designs, builds and runs the system. You see what the agents are doing in one command centre and approve the actions that matter.",
+        q: "Do we need to change our software to use an AI agent system?",
+        a: "No. Aygency slots AI agents into your existing workflows and connects them to the software your team already uses.",
       },
       {
-        q: "What is the CEO Agent?",
-        a: "The agent that sits above every other agent, reads across the whole operation, and tells you what is working, what is breaking, and what to do next. It is included in every system Aygency builds.",
+        q: "How does an AI agent system handle personal data?",
+        a: "Aygency handles personal data with a privacy-first approach and GDPR-aligned practices, and a data processing agreement (DPA) is available.",
       },
     ],
   },
@@ -195,6 +205,7 @@ export const answerPosts: InsightPost[] = [
         ],
         links: [
           { href: "/insights/ai-agent-crm-updates", label: "Can an AI agent keep our CRM up to date after every call and email?" },
+          { href: "/insights/what-is-an-ai-agent-system", label: "What is an AI agent system, and how is it different from a chatbot?" },
         ],
       },
       {
@@ -333,6 +344,9 @@ export const answerPosts: InsightPost[] = [
         heading: "What AI agents add",
         paragraphs: [
           "Agents handle the messy inputs and the exceptions, follow your policies, and keep a process moving end to end. Each one owns a role, like an employee, and a CEO Agent watches across all of them. Anything high-impact, such as a payment or a message to a customer, waits in your command centre for a person to approve.",
+        ],
+        links: [
+          { href: "/insights/what-is-an-ai-agent-system", label: "What is an AI agent system, and how is it different from a chatbot?" },
         ],
       },
       {
@@ -728,6 +742,9 @@ export const answerPosts: InsightPost[] = [
         paragraphs: [
           "Specialist agents, each built around one role in your workflow, the way you would brief a new employee. The CEO Agent, included in every system, reading across the operation and telling you what is working, what needs attention and what to do next. Your Brain, a private knowledge layer of how your business runs, which is yours to keep.",
           "A command centre where you see everything the agents have done and approve high-impact actions before they happen. Connections to the tools you already use, so agents slot into existing workflows and nobody has to change how they work.",
+        ],
+        links: [
+          { href: "/insights/what-is-an-ai-agent-system", label: "What is an AI agent system, and how is it different from a chatbot?" },
         ],
       },
       {
