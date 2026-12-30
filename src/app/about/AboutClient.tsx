@@ -215,6 +215,34 @@ export default function AboutClient() {
               </Reveal>
             ))}
           </div>
+
+          {/* Company facts in plain text, for buyers and for AI answers about Aygency */}
+          <div className="max-w-3xl mt-16">
+            <Reveal>
+              <h2 className="font-heading text-2xl md:text-3xl text-ghost uppercase font-semibold">
+                Aygency at a glance
+              </h2>
+            </Reveal>
+            <Reveal delay={0.05}>
+              <dl className="mt-8 divide-y divide-white/10 border-y border-white/10">
+                {[
+                  ["Company", "AYGENCY LTD, registered in England and Wales, company no. 17139454"],
+                  ["Founded", "April 2026, by Louis Rosenberg (Co-founder and CEO) and Erik (Co-founder and CTO)"],
+                  ["Based", "Borehamwood, Hertfordshire, United Kingdom"],
+                  ["What we do", "Design, build, deploy and operate custom AI agent systems that remove the bottlenecks stopping businesses from scaling"],
+                  ["Where we start", "The back office, then lead generation, outreach, inbound questions and content"],
+                  ["Control", "Human approval before high-impact actions, limited access for each agent, full logs of agent activity, pause or stop any agent instantly, and written red lines agents cannot cross"],
+                  ["Data", "Privacy first. Your data never trains external models. GDPR-aligned, with a data processing agreement (DPA) available"],
+                  ["Contact", "build@aygency.ai"],
+                ].map(([term, detail]) => (
+                  <div key={term} className="grid grid-cols-1 sm:grid-cols-[10rem_1fr] gap-1 sm:gap-6 py-4">
+                    <dt className="font-mono text-[11px] uppercase tracking-[0.18em] text-cyan sm:pt-1">{term}</dt>
+                    <dd className="font-sans text-ghost-muted leading-relaxed">{detail}</dd>
+                  </div>
+                ))}
+              </dl>
+            </Reveal>
+          </div>
         </SectionContainer>
       </section>
 
