@@ -61,6 +61,11 @@ export const answerPosts: InsightPost[] = [
         links: [
           { href: "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/the-ico-s-call-for-evidence-on-agentic-ai/about-agentic-ai/", label: "ICO: About agentic AI" },
         ],
+        links: [
+          { href: "/insights/whats-included-in-an-ai-agent-system", label: "What's included in an AI agent system?" },
+          { href: "/insights/ai-agents-vs-zapier-make-n8n", label: "AI agents vs Zapier, Make or n8n: which does my business need?" },
+          { href: "/insights/automation-vs-agent-systems", label: "Automation vs agent systems" },
+        ],
       },
       nextStep(
         "Next step",
@@ -213,6 +218,10 @@ export const answerPosts: InsightPost[] = [
         paragraphs: [
           "There is a short period at the start where we ask questions and watch how work flows. After that, the main change is time: hours back each week for the work that grows the business. We include training and ongoing support, so the team is confident from the first week.",
         ],
+        links: [
+          { href: "/insights/admin-assistant-vs-ai-agents", label: "Should I hire an admin assistant or use AI agents?" },
+          { href: "/insights/ai-agents-without-documented-processes", label: "Can AI agents work if our processes are not written down?" },
+        ],
       },
       nextStep(
         "Next step",
@@ -287,6 +296,9 @@ export const answerPosts: InsightPost[] = [
         heading: "Scaling with full control",
         paragraphs: [
           "Growing fast works best when you keep the final say. Every Aygency system has human approval before high-impact actions, limited access for each agent, full logs of what every agent did, the ability to pause or stop any agent instantly, and written red lines agents cannot cross. It is privacy-first and GDPR-aligned, with a DPA available. As the business grows we add agents and keep tuning the system, so it gets better as it gets bigger.",
+        ],
+        links: [
+          { href: "/insights/built-once-compound-forever", label: "Built once, compound forever: why agent systems appreciate" },
         ],
       },
       nextStep(
@@ -435,6 +447,9 @@ export const answerPosts: InsightPost[] = [
         heading: "When is a person the right answer?",
         paragraphs: [
           "When the role is built on relationships and judgement, like greeting clients or handling a difficult conversation. Agents support those people by clearing the admin around them, and where a decision needs a human, the approval is built into the workflow.",
+        ],
+        links: [
+          { href: "/insights/do-ai-agents-change-how-your-team-works", label: "Do AI agents mean changing how my team works?" },
         ],
       },
       {
@@ -769,6 +784,9 @@ export const answerPosts: InsightPost[] = [
         heading: "Why it is built this way",
         paragraphs: [
           "A script is finished the day it ships. An agent system becomes more valuable the longer it runs, because it keeps learning how your business works. That is why running and improving it is part of what you get, not an optional extra.",
+        ],
+        links: [
+          { href: "/insights/built-once-compound-forever", label: "Built once, compound forever: why agent systems appreciate" },
         ],
       },
       nextStep(
@@ -1152,6 +1170,7 @@ export const answerPosts: InsightPost[] = [
           { href: "/insights/back-office-tasks-ai-agents-can-take-over", label: "Which back-office tasks can AI agents take over?" },
           { href: "/insights/how-long-to-deploy-ai-agents", label: "How long does it take to deploy AI agents?" },
           { href: "/insights/ai-agent-invoice-processing", label: "Can an AI agent process supplier invoices end to end?" },
+          { href: "/insights/do-ai-agents-change-how-your-team-works", label: "Do AI agents mean changing how my team works?" },
         ],
       },
       nextStep(
