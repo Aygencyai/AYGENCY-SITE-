@@ -178,10 +178,11 @@ export const answerPosts: InsightPost[] = [
     slug: "do-ai-agents-change-how-your-team-works",
     title: "Do AI agents mean changing how my team works?",
     excerpt:
-      "No. Aygency designs agents around the way your business already runs, so your team keeps the tools and routines they know. The difference is that the repetitive work stops landing on their desks. Day to day, it feels like gaining a very fast colleague, not learning a new system.",
+      "No, adopting AI agents does not mean changing how your team works. Aygency designs AI agents around the way your business already runs, so your team keeps its tools and routines while the agents take on the repetitive work. The only addition is a command centre, where your team can see what the agents have done and a person approves every high-impact action.",
     metaDescription:
       "No. Aygency designs AI agents around how your business already runs, so your team keeps its tools and routines while the repetitive work leaves their desks.",
     date,
+    updated: "30 December 2026",
     readTime: "4 min read",
     content: [
       {
@@ -724,11 +725,11 @@ export const answerPosts: InsightPost[] = [
     slug: "whats-included-in-an-ai-agent-system",
     title: "What's included in an AI agent system from Aygency?",
     excerpt:
-      "Everything your business needs for agents to take real work off your team and keep getting better at it. That means discovery of your workflows, a system design you approve, specialist agents, the CEO Agent, your private Brain, a command centre with human approval, connections to the tools you already use, team training, and ongoing running and improvement. You get extra capacity built around how you already work, not another piece of software to manage.",
+      "An AI agent system from Aygency includes discovery of your workflows, a system design you approve, specialist agents, the CEO Agent, your private Brain, a command centre where a person approves high-impact actions, connections to your existing tools, team training, and ongoing running and improvement. Because each system is built for one business, its scope depends on the number and complexity of the workflows and the tools to connect.",
     metaDescription:
       "An Aygency AI agent system includes discovery, design, specialist agents, the CEO Agent, your Brain, a command centre with approvals, and ongoing improvement.",
     date,
-    updated: "3 November 2026",
+    updated: "30 December 2026",
     readTime: "4 min read",
     content: [
       {
@@ -797,10 +798,11 @@ export const answerPosts: InsightPost[] = [
     slug: "which-department-to-automate-first",
     title: "Which part of my business should I hand to AI agents first?",
     excerpt:
-      "Start with the back office. The repetitive admin, finance and operations work is where most businesses lose the most time, and it is the work that caps how fast you can grow. Clear that bottleneck first and the next one, usually lead generation, gets far easier to take on.",
+      "The first part of your business to hand to AI agents is the back office, where repetitive admin, finance and operations work usually caps how fast you can grow. Start with the single workflow that takes the most time or holds everything else up, such as client onboarding, and keep a person approving anything unusual in the command centre. Once that bottleneck is cleared, the next one, usually lead generation, gets far easier to take on.",
     metaDescription:
       "Start with the back office. Repetitive admin, finance and operations work is where most businesses lose the most time, so clear it before lead generation.",
     date: "5 November 2026",
+    updated: "30 December 2026",
     readTime: "4 min read",
     content: [
       {
