@@ -10,9 +10,11 @@ export const OG_IMAGE = {
 };
 
 /** Search title for insight and answer pages. Keeps the buyer's question
- *  at the front and drops the brand suffix if the title would run past
- *  60 characters. */
+ *  at the front and always ends with the brand, even past 60 characters:
+ *  AI answers that cite a page are far more likely to name the brand when
+ *  it is in the page title (Reach AI ghost citations study, Oct 2026), and
+ *  Google only shortens the displayed title, not the indexed one. */
 export function insightSearchTitle(pageTitle: string): string {
-  const withSuffix = `${pageTitle} | Aygency`;
-  return withSuffix.length <= 60 ? withSuffix : pageTitle;
+  if (/\baygency\b/i.test(pageTitle)) return pageTitle;
+  return `${pageTitle} | Aygency`;
 }
