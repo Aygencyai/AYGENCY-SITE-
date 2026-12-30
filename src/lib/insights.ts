@@ -32,6 +32,7 @@ const articlePosts: InsightPost[] = [
     metaDescription:
       "Everyone calls it “AI automation” now. Most of it is still a script. Here’s the line between automation and an agent system, and why it matters to you.",
     date: "12 June 2026",
+    updated: "14 December 2026",
     readTime: "4 min read",
     content: [
       {
@@ -61,6 +62,20 @@ const articlePosts: InsightPost[] = [
         ],
       },
     ],
+    faqs: [
+      {
+        q: "Are Zapier, Make and n8n automation or agent systems?",
+        a: "They are automation tools. They follow the fixed steps you set up, which suits tasks with hard edges. An agent system reads each case, decides what to do and handles the exceptions, and it can use those tools where they fit.",
+      },
+      {
+        q: "Can automation and AI agents work together in one business?",
+        a: "Yes. Most growing businesses get the best result from both: automation for fixed, repeatable steps and agents for work that needs reading, judgement and follow-up. An Aygency agent system puts each where it fits, then runs and improves the whole thing for you.",
+      },
+      {
+        q: "Does an agent system act without anyone checking?",
+        a: "Not on anything that matters. Agents ask for human approval before high-impact actions, each agent has only the access it needs, every action is logged, and you can pause or stop any agent instantly.",
+      },
+    ],
   },
   {
     slug: "built-once-compound-forever",
@@ -68,6 +83,7 @@ const articlePosts: InsightPost[] = [
     excerpt:
       "Almost everything a business spends on loses value over time. Agent systems do the opposite, on their own. Here’s why, and what that actually asks of you.",
     date: "16 June 2026",
+    updated: "14 December 2026",
     readTime: "5 min read",
     content: [
       {
@@ -101,6 +117,20 @@ const articlePosts: InsightPost[] = [
         paragraphs: [
           "The build is the on-ramp. The value is in what the system becomes after it. So when you’re weighing one up, the question isn’t only what it does on day one. It’s what it’ll have taught itself by day ninety, and whether someone’s making sure that’s the right thing.",
         ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What does “built once, compound forever” mean?",
+        a: "The system is built once around your workflows, then keeps getting better the longer it runs, because it learns from every cycle. Most things a business pays for lose value over time. An agent system gains it.",
+      },
+      {
+        q: "Who keeps an agent system pointed in the right direction?",
+        a: "We do. Aygency runs every system it builds for as long as you do. We keep it safe, point it at the work that matters and keep tuning it as your business changes.",
+      },
+      {
+        q: "Does a system that improves itself start doing more without me?",
+        a: "No. Getting better at the work does not widen what it is allowed to do. Each agent keeps limited access, works within written red lines and asks for human approval before high-impact actions. Every action is logged, and you can pause or stop any agent instantly.",
       },
     ],
   },
