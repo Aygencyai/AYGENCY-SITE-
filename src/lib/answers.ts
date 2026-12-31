@@ -1239,6 +1239,7 @@ export const answerPosts: InsightPost[] = [
           { href: "/insights/ai-agent-month-end-close", label: "Can an AI agent do our month-end close?" },
           { href: "/insights/ai-agent-expense-claims", label: "Can an AI agent handle staff expense claims?" },
           { href: "/insights/ai-agent-new-supplier-checks", label: "Can an AI agent check a new supplier's details before we pay them?" },
+          { href: "/insights/ai-agent-supplier-statement-reconciliation", label: "Can an AI agent match supplier statements to our ledger?" },
         ],
       },
       nextStep(
@@ -1408,6 +1409,7 @@ export const answerPosts: InsightPost[] = [
           { href: "/insights/ai-agent-month-end-close", label: "Can an AI agent do our month-end close?" },
           { href: "/insights/ai-agent-expense-claims", label: "Can an AI agent handle staff expense claims?" },
           { href: "/insights/ai-agent-new-supplier-checks", label: "Can an AI agent check a new supplier's details before we pay them?" },
+          { href: "/insights/ai-agent-supplier-statement-reconciliation", label: "Can an AI agent match supplier statements to our ledger?" },
         ],
       },
       nextStep(
@@ -1494,6 +1496,7 @@ export const answerPosts: InsightPost[] = [
           { href: "/insights/ai-agent-expense-claims", label: "Can an AI agent handle staff expense claims?" },
           { href: "/insights/ai-agent-vat-return-preparation", label: "Can an AI agent prepare our VAT return figures?" },
           { href: "/insights/ai-agent-year-end-accounts-pack", label: "Can an AI agent prepare our year-end accounts information for the accountant?" },
+          { href: "/insights/ai-agent-supplier-statement-reconciliation", label: "Can an AI agent match supplier statements to our ledger?" },
         ],
       },
       nextStep(
@@ -2125,5 +2128,81 @@ export const answerPosts: InsightPost[] = [
         a: "Yes. Aygency builds the agent around your accountant's existing checklist and the accounting software, email and shared folders your business already uses."
       }
     ]
+  },
+  {
+    slug: "ai-agent-supplier-statement-reconciliation",
+    title: "Can an AI agent match supplier statements to our ledger?",
+    excerpt: "Yes. An AI agent can match supplier statements to your ledger by checking each invoice, credit note and payment against your purchase records. Aygency, a UK AI agency, builds the agent around the inbox and accounting software you already use. Every proposed ledger change and every message to a supplier waits for a person to approve it in the command centre.",
+    metaDescription: "Yes. An Aygency AI agent matches supplier statements to your ledger and prepares any changes or supplier queries for your approval.",
+    date: "31 December 2026",
+    updated: "31 December 2026",
+    readTime: "3 min read",
+    content: [
+      {
+        heading: "How does an AI agent check a supplier statement?",
+        paragraphs: [
+          "The agent collects supplier statements from your accounts inbox, finds each supplier in your accounting software and compares the statement with your purchase ledger.",
+          "HMRC's VAT Notice 700/21 encourages businesses to record individual supplies digitally, because this lowers the chance of invoices being missed or entered twice. The agent links each matched statement line to its recorded invoice and flags any line that appears twice.",
+          "GOV.UK includes debts a limited company owes among the accounting records it must keep. Matching supplier statements gives your bookkeeper a clear view of those debts before month end.",
+        ],
+        links: [
+          { href: "https://www.gov.uk/guidance/record-keeping-for-vat-notice-70021", label: "GOV.UK: HMRC VAT Notice 700/21 on record keeping" },
+          { href: "https://www.gov.uk/running-a-limited-company/company-and-accounting-records", label: "GOV.UK: Company and accounting records" },
+        ],
+      },
+      {
+        heading: "What happens when the statement and ledger differ?",
+        paragraphs: [
+          "When a supplier statement line has no matching ledger entry, the agent searches your accounts inbox for the invoice or credit note and prepares the missing entry for a person to approve. If the document is still missing, the agent drafts a request asking the supplier for a copy.",
+          "Your bookkeeper keeps responsibility for accounting and VAT decisions, with the agent's explanation and supporting documents beside each difference. For example, the agent can show that a payment left your bank after the supplier issued its statement.",
+        ],
+      },
+      {
+        heading: "Supplier statement matching by hand vs with an Aygency agent",
+        paragraphs: [
+          "By hand: someone opens each supplier statement, ticks off ledger entries and searches email for missing documents before month end.",
+          "With an Aygency agent: supplier statements are checked as they arrive, and your finance team reviews a prepared summary. The agent works like a member of your team, but faster and to a better standard, helping your business scale.",
+        ],
+      },
+      {
+        heading: "How do you stay in control of the agent?",
+        paragraphs: [
+          "We design the agent around your real workflow, starting with the suppliers that send you the most statements and following the steps your bookkeeper uses today.",
+          "Changing the ledger, contacting a supplier and paying a supplier all need human approval before the agent acts. The agent has limited access to the inbox and accounting records it needs, and full logs record its activity. Written red lines that agents cannot cross keep supplier bank details unchanged, and you can pause or stop the agent instantly.",
+          "Aygency is privacy-first and GDPR-aligned, with a data processing agreement (DPA) available. Removing back-office bottlenecks like this gives your team time to grow the business. In one deployment, a single deployed agent saved a business over 100 hours of work.",
+        ],
+      },
+      {
+        heading: "Related questions",
+        paragraphs: [
+          "See how Aygency agents handle the finance work around supplier statements.",
+        ],
+        links: [
+          { href: "/insights/ai-agent-invoice-processing", label: "Can an AI agent process supplier invoices end to end?" },
+          { href: "/insights/ai-agent-bank-reconciliation", label: "Can an AI agent reconcile our bank transactions every day?" },
+          { href: "/insights/ai-agent-month-end-close", label: "Can an AI agent do our month-end close?" },
+        ],
+      },
+      nextStep(
+        "Next step",
+        "Supplier statement matching is a practical first step for Aygency's back-office agents. See how our back-office agents work, or talk to us about the statements your suppliers send.",
+        "/services/back-office-agents",
+        "See back-office agents",
+      ),
+    ],
+    faqs: [
+      {
+        q: "Does an AI agent need a particular supplier statement format?",
+        a: "An Aygency agent reads the supplier statements your suppliers already send, such as PDF attachments and emails. Any supplier statement the agent cannot read clearly goes to a person in the command centre.",
+      },
+      {
+        q: "Will the AI agent change our ledger on its own?",
+        a: "The AI agent prepares each proposed ledger change with the supporting document, and a person approves every ledger change in the command centre before the agent records it.",
+      },
+      {
+        q: "How often can the AI agent match supplier statements to our ledger?",
+        a: "The AI agent can match supplier statements to your ledger as each statement arrives or on a monthly schedule, following the timing your bookkeeper already uses.",
+      },
+    ],
   },
 ];
